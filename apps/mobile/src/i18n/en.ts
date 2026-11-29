@@ -20,7 +20,13 @@ export const en = {
 
   welcome: {
     tagline: 'Snap your plate. Know your date.',
-    body: 'Take a photo of your meal to see its calories, and see an estimated date for reaching your goal weight.',
+    body: 'A weight-loss helper made for the food you already love.',
+    points: {
+      scan: 'Snap any meal to see its estimated calories',
+      recipes:
+        '30 lighter desi recipes are waiting for you: daal, karahi, biryani and more, all halal',
+      date: 'A daily calorie target and an estimated goal date',
+    },
     start: 'Get started',
     haveAccount: 'I already have an account',
     photoAlt: 'A thali with rice, daal and roti',
