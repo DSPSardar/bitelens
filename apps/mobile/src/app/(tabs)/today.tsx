@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Redirect, router } from 'expo-router';
-import { Alert, Pressable, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { MEAL_TYPES, scansLeft, type MealType, type PlannedMeal } from '@bitelens/core';
 import {
   useDayPlan,
@@ -14,6 +14,7 @@ import {
 } from '@/data/hooks';
 import type { MealLog, Recipe } from '@/data/types';
 import { formatNumber, useT } from '@/i18n';
+import { confirmAction } from '@/lib/confirm';
 import { todayIso } from '@/lib/dates';
 import { ProjectionCard } from '@/ui/ProjectionCard';
 import { Ring } from '@/ui/charts';
@@ -60,10 +61,13 @@ export default function Today() {
     });
 
   const confirmDelete = (log: MealLog) =>
-    Alert.alert(t('today.removeTitle'), log.items.map((i) => i.name).join(', '), [
-      { text: t('common.cancel'), style: 'cancel' },
-      { text: t('common.remove'), style: 'destructive', onPress: () => deleteLog.mutate(log.id) },
-    ]);
+    confirmAction({
+      title: t('today.removeTitle'),
+      body: log.items.map((i) => i.name).join(', '),
+      confirmLabel: t('common.remove'),
+      cancelLabel: t('common.cancel'),
+      onConfirm: () => deleteLog.mutate(log.id),
+    });
 
   return (
     <Screen>

@@ -1,0 +1,43 @@
+name: Web demo
+
+# Publishes the demo-mode web build to GitHub Pages. No backend keys are used: the demo keeps
+# each visitor's data in their own browser.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @bitelens/mobile exec expo export --platform web --output-dir dist
+        env:
+          EXPO_BASE_URL: /${{ github.event.repository.name }}
+      # Single-page app: unknown paths must serve the app so deep links and reloads work.
+      - run: cp apps/mobile/dist/index.html apps/mobile/dist/404.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/mobile/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

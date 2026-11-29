@@ -1,7 +1,7 @@
 import { useQueryClient } from '@tanstack/react-query';
 import { Redirect, router } from 'expo-router';
 import { useState } from 'react';
-import { Alert, Linking, Pressable, View } from 'react-native';
+import { Linking, Pressable, View } from 'react-native';
 import {
   ageOn,
   cmToFtIn,
@@ -15,6 +15,7 @@ import { backend } from '@/data/backend';
 import { useEntitlements, usePlanState, useSaveGoal, useSaveProfile } from '@/data/hooks';
 import type { Profile } from '@/data/types';
 import { useT } from '@/i18n';
+import { confirmAction } from '@/lib/confirm';
 import { todayIso } from '@/lib/dates';
 import { restore } from '@/lib/purchases';
 import { useOnboarding } from '@/state/onboarding';
@@ -81,26 +82,25 @@ export default function Settings() {
     url ? void Linking.openURL(url) : setMessage(t('paywall.linkMissing'));
 
   const deleteAccount = () =>
-    Alert.alert(t('settings.deleteTitle'), t('settings.deleteBody'), [
-      { text: t('common.cancel'), style: 'cancel' },
-      {
-        text: t('settings.deleteConfirm'),
-        style: 'destructive',
-        onPress: async () => {
-          setDeleting(true);
-          try {
-            await backend.auth.deleteAccount();
-            useOnboarding.getState().reset();
-            client.clear();
-            router.replace('/welcome');
-          } catch {
-            setMessage(t('settings.deleteFailed'));
-          } finally {
-            setDeleting(false);
-          }
-        },
+    confirmAction({
+      title: t('settings.deleteTitle'),
+      body: t('settings.deleteBody'),
+      confirmLabel: t('settings.deleteConfirm'),
+      cancelLabel: t('common.cancel'),
+      onConfirm: async () => {
+        setDeleting(true);
+        try {
+          await backend.auth.deleteAccount();
+          useOnboarding.getState().reset();
+          client.clear();
+          router.replace('/welcome');
+        } catch {
+          setMessage(t('settings.deleteFailed'));
+        } finally {
+          setDeleting(false);
+        }
       },
-    ]);
+    });
 
   const pills = <V extends string>(
     value: V,

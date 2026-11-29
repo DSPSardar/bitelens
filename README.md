@@ -5,6 +5,16 @@ Snap your plate. Know your date.
 A mobile app that helps adults lose weight safely: photograph a meal, see its estimated calories,
 and see an estimated goal date that updates from real weigh-ins. Built for South Asian and halal food.
 
+## Live demo
+
+**[Open the web demo](https://dspsardar.github.io/bitelens/)** — best viewed on a phone, or in a
+narrow browser window. It runs in demo mode: nothing is sent to a server, your answers stay in
+your own browser, and the photo scan shows a labelled sample result instead of a real AI estimate.
+
+| Your date                                                     | Today                                                          | Cooking mode                                                    | Progress (dark mode)                                                |
+| ------------------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------- |
+| ![Estimated goal date screen](docs/screenshots/your-date.jpg) | ![Today screen with calories left](docs/screenshots/today.jpg) | ![Step-by-step cooking mode](docs/screenshots/cooking-mode.jpg) | ![Progress screen in dark mode](docs/screenshots/progress-dark.jpg) |
+
 ## Layout
 
 | Path            | What                                                                            |
