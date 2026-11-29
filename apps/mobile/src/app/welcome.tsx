@@ -10,7 +10,7 @@ import { space, useColors } from '@/ui/theme';
 
 // Stock photo from Unsplash; see docs/PHOTO_CREDITS.md. Override with EXPO_PUBLIC_WELCOME_PHOTO_URL.
 const WELCOME_PHOTO =
-  'https://images.unsplash.com/photo-1680993032090-1ef7ea9b51e5?w=900&q=70&auto=format&fit=crop';
+  'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=70&auto=format&fit=crop';
 
 export default function Welcome() {
   const t = useT();

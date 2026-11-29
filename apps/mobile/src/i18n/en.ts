@@ -29,7 +29,7 @@ export const en = {
     },
     start: 'Get started',
     haveAccount: 'I already have an account',
-    photoAlt: 'A plate of rice, lentils, vegetables and flatbread',
+    photoAlt: 'A colourful plate of vegetables, chickpeas and avocado',
   },
 
   onboarding: {
