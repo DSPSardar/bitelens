@@ -804,7 +804,8 @@
       "Grate the cucumber into the yogurt with a pinch of salt for the raita.",
       "Serve the khichdi topped with coriander, with the raita on the side."
     ],
-    "reviewed": false
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1630409351217-bc4fa6422075?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "fish-curry-with-rice",
@@ -1047,7 +1048,8 @@
       "Whisk the yogurt with a pinch of salt for a plain raita and warm the rotis.",
       "Scatter the coriander over the daal and serve with the rotis and raita."
     ],
-    "reviewed": false
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1626500154744-e4b394ffea16?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "masoor-daal-with-brown-rice",
@@ -1504,7 +1506,8 @@
       "Sizzle the cumin in the remaining oil and pour it over the daal.",
       "Serve the bhindi and daal with warm rotis, the yogurt and a scatter of coriander."
     ],
-    "reviewed": false
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1788621138183-dda1ef14b032?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "desi-chicken-vegetable-soup",
@@ -1596,7 +1599,8 @@
       "Return the chicken to the pot and season with the black pepper and lemon juice.",
       "Ladle into bowls and top with the coriander."
     ],
-    "reviewed": false
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1665594051407-7385d281ad76?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "haleem-style-chicken-and-lentils",
@@ -1928,7 +1932,8 @@
       "Warm the rotis on a dry pan.",
       "Serve the fish with the kachumber and rotis."
     ],
-    "reviewed": false
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1665401015549-712c0dc5ef85?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "matar-paneer-with-roti",
@@ -2683,6 +2688,7 @@
       "Toss the sprouts with the vegetables, cumin, chilli powder, salt and lemon juice.",
       "Top with the roasted peanuts and coriander and eat straight away."
     ],
-    "reviewed": false
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1622732777601-e744c3401d44?w=900&q=70&auto=format&fit=crop"
   }
 ]
