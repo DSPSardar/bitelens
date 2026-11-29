@@ -8,6 +8,10 @@ import { PhotoSlot } from '@/ui/PhotoSlot';
 import { Button, Screen, T } from '@/ui/kit';
 import { space } from '@/ui/theme';
 
+// Stock photo from Unsplash; see docs/PHOTO_CREDITS.md. Override with EXPO_PUBLIC_WELCOME_PHOTO_URL.
+const WELCOME_PHOTO =
+  'https://images.unsplash.com/photo-1680993032090-1ef7ea9b51e5?w=900&q=70&auto=format&fit=crop';
+
 export default function Welcome() {
   const t = useT();
   return (
@@ -39,7 +43,7 @@ export default function Welcome() {
         <PhotoSlot
           label={t('welcome.photoAlt')}
           height={280}
-          uri={process.env.EXPO_PUBLIC_WELCOME_PHOTO_URL}
+          uri={process.env.EXPO_PUBLIC_WELCOME_PHOTO_URL ?? WELCOME_PHOTO}
         />
         <View style={{ gap: space.sm }}>
           <T v="label" muted>

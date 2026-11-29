@@ -48,12 +48,12 @@ const out = [
     )
     .join(',\n') + ';',
   '',
-  'insert into public.recipes (slug, title, meal_type, servings, prep_minutes, steps, tags, reviewed, sort_order)',
+  'insert into public.recipes (slug, title, meal_type, servings, prep_minutes, steps, tags, reviewed, sort_order, image_url)',
   'values',
   ordered
     .map((r, index) => {
       if (r.reviewed !== false) throw new Error(`${r.slug}: reviewed must be false in seed data`);
-      return `  (${q(r.slug)}, ${q(r.title)}, ${q(r.meal_type)}, ${r.servings}, ${r.prep_minutes}, ${arr(r.steps)}, ${arr(r.tags)}, false, ${index})`;
+      return `  (${q(r.slug)}, ${q(r.title)}, ${q(r.meal_type)}, ${r.servings}, ${r.prep_minutes}, ${arr(r.steps)}, ${arr(r.tags)}, false, ${index}, ${r.image_url ? q(r.image_url) : 'null'})`;
     })
     .join(',\n') + ';',
   '',

@@ -30,6 +30,8 @@ export interface RecipeDef {
   steps: readonly string[];
   /** Stays false until a registered dietitian signs off. */
   reviewed: boolean;
+  /** Optional food photo. See docs/PHOTO_CREDITS.md. */
+  image_url?: string;
 }
 
 export interface Nutrition {

@@ -23,7 +23,7 @@ export const en = {
     body: 'Take a photo of your meal to see its calories, and see an estimated date for reaching your goal weight.',
     start: 'Get started',
     haveAccount: 'I already have an account',
-    photoAlt: 'A plate of daal, rice and salad',
+    photoAlt: 'A thali with rice, daal and roti',
   },
 
   onboarding: {

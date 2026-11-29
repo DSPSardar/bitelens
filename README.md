@@ -15,6 +15,9 @@ your own browser, and the photo scan shows a labelled sample result instead of a
 | ------------------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------- |
 | ![Estimated goal date screen](docs/screenshots/your-date.jpg) | ![Today screen with calories left](docs/screenshots/today.jpg) | ![Step-by-step cooking mode](docs/screenshots/cooking-mode.jpg) | ![Progress screen in dark mode](docs/screenshots/progress-dark.jpg) |
 
+Food photos are stock photos from Unsplash, chosen to look like each dish; see
+[docs/PHOTO_CREDITS.md](docs/PHOTO_CREDITS.md).
+
 ## Layout
 
 | Path            | What                                                                            |

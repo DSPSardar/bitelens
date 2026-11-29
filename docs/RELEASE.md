@@ -46,7 +46,8 @@ Work down the list. "Owner" items need accounts or people only the owner can sup
 
 - [ ] Dietitian review: set `reviewed = true` only for recipes that are signed off
 - [ ] Review the paneer entry (USDA survey data lists it with more carbohydrate and less protein than typical paneer)
-- [ ] Real food photography: Welcome photo (`EXPO_PUBLIC_WELCOME_PHOTO_URL`) and `recipes.image_url` for all 30 recipes
+- [ ] Food photos: stock photos from Unsplash are in place (`docs/PHOTO_CREDITS.md`). Twelve are approximate
+      matches; replace them, ideally with photos of the recipes as cooked, before launch
 - [ ] Final app icon and splash (the current ones in `apps/mobile/assets` are placeholders)
 
 ## 6. App build

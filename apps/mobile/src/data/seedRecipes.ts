@@ -29,7 +29,7 @@ export const seedRecipes: Recipe[] = (recipesJson as RecipeDef[])
     steps: [...r.steps],
     tags: [...r.tags],
     reviewed: r.reviewed,
-    imageUrl: null,
+    imageUrl: r.image_url ?? null,
     sortOrder: 0,
     nutrition: recipeNutrition(r, bySlug),
     ingredients: r.ingredients.map((line) => ({
