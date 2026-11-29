@@ -11,7 +11,10 @@
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm --filter @bitelens/core test",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "seed:build": "node scripts/build-seed.mjs",
+    "check:sync": "node scripts/check-sync.mjs",
+    "test:rls": "supabase/tests/run-rls.sh"
   },
   "devDependencies": {
     "eslint": "^9.39.5",

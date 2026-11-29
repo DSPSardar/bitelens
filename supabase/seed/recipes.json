@@ -1,0 +1,2173 @@
+[
+  {
+    "slug": "anda-bhurji-with-roti",
+    "title": "Anda bhurji with spinach and roti",
+    "meal_type": "breakfast",
+    "servings": 2,
+    "prep_minutes": 15,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "egg-whole-raw",
+        "grams": 200
+      },
+      {
+        "ingredient": "egg-white-raw",
+        "grams": 200
+      },
+      {
+        "ingredient": "onion",
+        "grams": 80
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 120
+      },
+      {
+        "ingredient": "spinach",
+        "grams": 100
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 6
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 100
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Beat the whole eggs and egg whites together with the salt.",
+      "Heat the oil in a non-stick pan and soften the onion and green chilli for 3 minutes.",
+      "Add the tomato, turmeric and chilli powder and cook until pulpy.",
+      "Stir in the spinach until wilted.",
+      "Pour in the eggs and scramble gently over a low heat until just set.",
+      "Top with coriander and serve with warm roti."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "besan-cheela-with-yogurt",
+    "title": "Besan cheela with yogurt dip",
+    "meal_type": "breakfast",
+    "servings": 2,
+    "prep_minutes": 20,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "besan",
+        "grams": 100
+      },
+      {
+        "ingredient": "onion",
+        "grams": 60
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 80
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 6
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 10
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 260
+      },
+      {
+        "ingredient": "mint-leaves",
+        "grams": 5
+      }
+    ],
+    "steps": [
+      "Whisk the besan with about 200 ml water, turmeric, cumin and salt into a smooth, pourable batter.",
+      "Stir in the finely chopped onion, tomato, green chilli and coriander.",
+      "Heat a non-stick pan, brush with a little oil and pour in a ladle of batter, spreading it thin.",
+      "Cook 2-3 minutes each side until golden; repeat to make 4 cheelas.",
+      "Stir chopped mint and a pinch of salt into the yogurt and serve alongside."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "chicken-keema-on-toast",
+    "title": "Chicken keema on whole-wheat toast",
+    "meal_type": "breakfast",
+    "servings": 2,
+    "prep_minutes": 20,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-mince-raw",
+        "grams": 200
+      },
+      {
+        "ingredient": "bread-whole-wheat",
+        "grams": 120
+      },
+      {
+        "ingredient": "onion",
+        "grams": 80
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 80
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 5
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Heat the oil in a pan and soften the onion, ginger, garlic and green chilli.",
+      "Add the chicken mince and cook on a high heat, breaking it up, until no longer pink.",
+      "Stir in the tomato, ground spices and salt and cook 5 minutes.",
+      "Add the peas and a splash of water and simmer until the keema is thick and dry.",
+      "Toast the bread, pile the keema on top and finish with coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "lighter-paneer-bhurji-toast",
+    "title": "Lighter paneer bhurji on toast",
+    "meal_type": "breakfast",
+    "servings": 2,
+    "prep_minutes": 15,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "paneer",
+        "grams": 100
+      },
+      {
+        "ingredient": "cottage-cheese-low-fat",
+        "grams": 160
+      },
+      {
+        "ingredient": "bread-whole-wheat",
+        "grams": 130
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 100
+      },
+      {
+        "ingredient": "onion",
+        "grams": 70
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 2
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 5
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Crumble the paneer and mix it with the cottage cheese.",
+      "Heat the oil in a non-stick pan, crackle the cumin and soften the onion and green chilli.",
+      "Add the tomato, peas, turmeric, chilli powder and salt and cook 4 minutes.",
+      "Stir in the paneer mixture and warm through for 2-3 minutes.",
+      "Toast the bread and serve the bhurji on top with coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "mango-yogurt-overnight-oats",
+    "title": "Mango yogurt overnight oats",
+    "meal_type": "breakfast",
+    "servings": 2,
+    "prep_minutes": 10,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "oats",
+        "grams": 80
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 350
+      },
+      {
+        "ingredient": "milk-low-fat",
+        "grams": 200
+      },
+      {
+        "ingredient": "chia-seeds",
+        "grams": 20
+      },
+      {
+        "ingredient": "mango",
+        "grams": 150
+      },
+      {
+        "ingredient": "almonds",
+        "grams": 16
+      },
+      {
+        "ingredient": "cardamom",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Stir the oats, chia seeds, yogurt, milk and cardamom together in a bowl.",
+      "Divide between two jars, cover and chill overnight (or at least 4 hours).",
+      "Dice the mango and roughly chop the almonds.",
+      "Top each jar with mango and almonds just before eating."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "masala-oats-with-raita",
+    "title": "Masala oats with peas and raita",
+    "meal_type": "breakfast",
+    "servings": 2,
+    "prep_minutes": 15,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "oats",
+        "grams": 80
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 120
+      },
+      {
+        "ingredient": "carrot",
+        "grams": 60
+      },
+      {
+        "ingredient": "onion",
+        "grams": 60
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 80
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 6
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 360
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 100
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Heat the oil in a saucepan and let the cumin seeds crackle.",
+      "Add the onion, green chilli and carrot and cook for 3 minutes.",
+      "Stir in the tomato, peas, turmeric and salt and cook 2 minutes more.",
+      "Add the oats and 400 ml water, then simmer 5 minutes, stirring, until thick.",
+      "Mix the grated cucumber into the yogurt to make a quick raita.",
+      "Serve the oats topped with coriander and the raita on the side."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "moong-dal-chilla-with-paneer",
+    "title": "Moong daal chilla with paneer filling",
+    "meal_type": "breakfast",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "moong-dal-raw",
+        "grams": 110
+      },
+      {
+        "ingredient": "paneer",
+        "grams": 70
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 150
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 6
+      },
+      {
+        "ingredient": "onion",
+        "grams": 50
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 10
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Soak the moong overnight (or 4 hours in hot water), then drain.",
+      "Blend the moong with ginger, green chilli, cumin, salt and enough water for a pourable batter.",
+      "Crumble the paneer and mix with chopped onion and coriander.",
+      "Lightly oil a non-stick pan, spread a ladle of batter thin and cook until the underside is golden.",
+      "Scatter over some paneer filling, fold and cook 1 minute more; repeat for 4 chillas.",
+      "Serve hot with the yogurt on the side."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "chana-masala-with-rice-and-raita",
+    "title": "Chana masala with rice and raita",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chickpeas-canned",
+        "grams": 400
+      },
+      {
+        "ingredient": "rice-white-raw",
+        "grams": 60
+      },
+      {
+        "ingredient": "onion",
+        "grams": 120
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 200
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 10
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 250
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 100
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 10
+      }
+    ],
+    "steps": [
+      "Rinse the rice and boil it in plenty of water for 10-12 minutes, then drain.",
+      "Heat the oil, crackle the cumin and brown the onion with the ginger, garlic and green chilli.",
+      "Add the ground spices and crushed tomatoes and cook 5 minutes until thick.",
+      "Stir in the drained chickpeas with 150 ml water and simmer 10 minutes, mashing a few to thicken.",
+      "Mix the grated cucumber into the yogurt for the raita.",
+      "Serve the chana over the rice with raita and coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "chicken-biryani-style-rice",
+    "title": "Chicken biryani-style rice",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 190
+      },
+      {
+        "ingredient": "rice-white-raw",
+        "grams": 120
+      },
+      {
+        "ingredient": "onion",
+        "grams": 150
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 150
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 150
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 100
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 10
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "cardamom",
+        "grams": 1
+      },
+      {
+        "ingredient": "cinnamon",
+        "grams": 1
+      },
+      {
+        "ingredient": "cloves",
+        "grams": 1
+      },
+      {
+        "ingredient": "bay-leaf",
+        "grams": 1
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 10
+      },
+      {
+        "ingredient": "mint-leaves",
+        "grams": 8
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Rinse the rice and soak it while you prepare the chicken.",
+      "Heat the oil with the whole spices, then brown the sliced onion well.",
+      "Add the ginger, garlic, green chilli and cubed chicken and sear for 3 minutes.",
+      "Stir in the tomato, yogurt, turmeric, chilli powder and salt and cook 5 minutes.",
+      "Add the drained rice, peas and 260 ml water, bring to a boil, then cover tightly.",
+      "Cook on the lowest heat for 12 minutes, rest 5 minutes, then fluff with the mint and coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "chicken-tikka-roti-wrap",
+    "title": "Chicken tikka roti wrap",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 200
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 80
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 3
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 1
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 5
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 140
+      },
+      {
+        "ingredient": "onion",
+        "grams": 80
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 100
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "lettuce-romaine",
+        "grams": 60
+      },
+      {
+        "ingredient": "mint-leaves",
+        "grams": 5
+      }
+    ],
+    "steps": [
+      "Cut the chicken into strips and coat in the yogurt, ginger, garlic, spices, lemon juice and salt.",
+      "Leave to marinate for 10 minutes while you slice the salad.",
+      "Heat a griddle or non-stick pan with the oil until very hot.",
+      "Cook the chicken 4-5 minutes each side until charred at the edges and cooked through.",
+      "Warm the rotis and fill with lettuce, cucumber, tomato, onion, mint and the chicken.",
+      "Roll up tightly and serve."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "fish-curry-with-rice",
+    "title": "Light fish curry with okra and rice",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "tilapia-raw",
+        "grams": 240
+      },
+      {
+        "ingredient": "rice-white-raw",
+        "grams": 110
+      },
+      {
+        "ingredient": "okra",
+        "grams": 200
+      },
+      {
+        "ingredient": "onion",
+        "grams": 120
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 250
+      },
+      {
+        "ingredient": "coconut-milk",
+        "grams": 60
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "mustard-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 2
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "tamarind",
+        "grams": 10
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-mustard",
+        "grams": 6
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Rinse the rice and boil it for 10-12 minutes, then drain.",
+      "Rub the fish pieces with half the turmeric and salt.",
+      "Heat the oil, add the mustard seeds, then soften the onion, ginger and garlic.",
+      "Add the okra and cook 3 minutes, then stir in the crushed tomatoes, spices, tamarind and 150 ml water.",
+      "Simmer 8 minutes, add the coconut milk and slide in the fish.",
+      "Poach gently for 5-6 minutes until the fish flakes; serve with the rice and coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "keema-matar-with-roti",
+    "title": "Keema matar with roti",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "beef-mince-lean-raw",
+        "grams": 200
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 200
+      },
+      {
+        "ingredient": "onion",
+        "grams": 120
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 150
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 10
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 120
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Heat the oil, crackle the cumin and brown the onion with the ginger, garlic and green chilli.",
+      "Add the lean mince and cook on a high heat until browned and crumbly.",
+      "Stir in the tomato, ground spices and salt and cook until the oil just separates.",
+      "Add the peas and 100 ml water, cover and simmer 8-10 minutes.",
+      "Scatter with coriander and serve with warm roti."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "masoor-daal-with-brown-rice",
+    "title": "Masoor daal with spinach and brown rice",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "masoor-dal-raw",
+        "grams": 150
+      },
+      {
+        "ingredient": "rice-brown-raw",
+        "grams": 80
+      },
+      {
+        "ingredient": "spinach",
+        "grams": 100
+      },
+      {
+        "ingredient": "onion",
+        "grams": 80
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 2
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 200
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 10
+      }
+    ],
+    "steps": [
+      "Put the brown rice on to boil; it needs about 25 minutes (or use a pressure cooker).",
+      "Rinse the masoor and simmer with turmeric, salt and 600 ml water for 15-18 minutes until soft.",
+      "Stir the tomato and spinach into the daal for the last 5 minutes.",
+      "Heat the oil in a small pan, crackle the cumin and fry the onion, garlic and ginger until golden.",
+      "Add the chilli powder to the tarka and pour it over the daal.",
+      "Finish with lemon juice and serve with the rice and yogurt."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "moong-daal-khichdi-with-raita",
+    "title": "Moong daal khichdi with raita",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "moong-dal-raw",
+        "grams": 120
+      },
+      {
+        "ingredient": "rice-white-raw",
+        "grams": 80
+      },
+      {
+        "ingredient": "carrot",
+        "grams": 80
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 80
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "ghee",
+        "grams": 8
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 250
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 80
+      },
+      {
+        "ingredient": "mint-leaves",
+        "grams": 5
+      }
+    ],
+    "steps": [
+      "Rinse the moong and rice together until the water runs clear.",
+      "Heat the ghee in a pressure cooker or heavy pan and crackle the cumin with the ginger.",
+      "Add the moong, rice, carrot, peas, turmeric, salt and 800 ml water.",
+      "Pressure-cook for 10 minutes (or simmer covered 25 minutes) until soft and porridge-like.",
+      "Stir the grated cucumber and mint into the yogurt.",
+      "Serve the khichdi hot with the raita."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "palak-paneer-with-roti",
+    "title": "Lighter palak paneer with roti",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "spinach",
+        "grams": 400
+      },
+      {
+        "ingredient": "paneer",
+        "grams": 160
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 150
+      },
+      {
+        "ingredient": "onion",
+        "grams": 100
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 6
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 120
+      }
+    ],
+    "steps": [
+      "Blanch the spinach in boiling water for 2 minutes, drain and blend to a rough puree with the green chilli.",
+      "Heat the oil, crackle the cumin and soften the onion, garlic and ginger.",
+      "Add the tomato, turmeric and salt and cook until the tomato breaks down.",
+      "Stir in the spinach puree and simmer 5 minutes.",
+      "Take off the heat and stir in the yogurt in place of cream.",
+      "Fold in the cubed paneer, warm through gently and serve with roti."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "rajma-chawal",
+    "title": "Rajma chawal with yogurt",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "kidney-beans-cooked",
+        "grams": 480
+      },
+      {
+        "ingredient": "rice-white-raw",
+        "grams": 70
+      },
+      {
+        "ingredient": "onion",
+        "grams": 120
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 200
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 10
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 150
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 10
+      }
+    ],
+    "steps": [
+      "Rinse the rice and boil it for 10-12 minutes, then drain.",
+      "Heat the oil, crackle the cumin and brown the onion with the ginger and garlic.",
+      "Add the ground spices and crushed tomatoes and cook to a thick masala.",
+      "Stir in the boiled (or tinned, drained) kidney beans with 200 ml water.",
+      "Simmer 10-12 minutes, mashing a few beans so the gravy turns creamy.",
+      "Serve over the rice with the yogurt and coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "anda-curry-with-brown-rice",
+    "title": "Anda curry with peas and brown rice",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "egg-hard-boiled",
+        "grams": 240
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 300
+      },
+      {
+        "ingredient": "onion",
+        "grams": 150
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 150
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 100
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "rice-brown-raw",
+        "grams": 80
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Put the brown rice on to boil; it needs about 25 minutes.",
+      "Hard-boil the eggs for 9 minutes, cool in cold water and peel.",
+      "Heat the oil, crackle the cumin and brown the onion with the ginger and garlic.",
+      "Add the crushed tomatoes, ground spices and salt and cook until thick.",
+      "Stir in the peas, yogurt and 150 ml water and simmer 5 minutes.",
+      "Halve the eggs, nestle them into the gravy and warm through.",
+      "Serve with the rice and coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "haleem-style-chicken-and-lentils",
+    "title": "Haleem-style chicken, lentils and cracked wheat",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 150
+      },
+      {
+        "ingredient": "bulgur-dry",
+        "grams": 60
+      },
+      {
+        "ingredient": "masoor-dal-raw",
+        "grams": 60
+      },
+      {
+        "ingredient": "moong-dal-raw",
+        "grams": 40
+      },
+      {
+        "ingredient": "onion",
+        "grams": 100
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 12
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "ghee",
+        "grams": 10
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      },
+      {
+        "ingredient": "mint-leaves",
+        "grams": 5
+      }
+    ],
+    "steps": [
+      "Rinse the cracked wheat, masoor and moong together.",
+      "Put them in a pressure cooker with the chicken, ginger, garlic, spices, salt and 800 ml water.",
+      "Pressure-cook for 15 minutes until everything is very soft.",
+      "Lift out the chicken, shred it, and mash the grains and lentils with a whisk or stick blender.",
+      "Return the chicken and simmer, stirring, until thick and stretchy.",
+      "Fry the sliced onion in the ghee until deep golden and spoon over the top.",
+      "Serve with lemon juice, coriander and mint."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "lighter-chicken-karahi",
+    "title": "Lighter chicken karahi",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 220
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 400
+      },
+      {
+        "ingredient": "onion",
+        "grams": 100
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 15
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 10
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 10
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 12
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 110
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 10
+      }
+    ],
+    "steps": [
+      "Heat the oil in a karahi or wok and sear the cubed chicken until it changes colour.",
+      "Add the garlic and half the ginger and fry for 1 minute.",
+      "Add the chopped tomatoes, salt and spices, cover and cook 10 minutes until the tomatoes collapse.",
+      "Uncover and cook on a high heat, stirring, until the masala clings to the chicken.",
+      "Add the green chillies and remaining ginger cut into matchsticks and cook 2 minutes more.",
+      "Finish with coriander and serve with roti."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "lobia-masala-with-roti",
+    "title": "Lobia masala with roti and raita",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "black-eyed-peas-cooked",
+        "grams": 450
+      },
+      {
+        "ingredient": "onion",
+        "grams": 100
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 200
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 60
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 200
+      },
+      {
+        "ingredient": "mint-leaves",
+        "grams": 5
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Heat the oil, crackle the cumin and soften the onion, ginger, garlic and green chilli.",
+      "Add the crushed tomatoes, ground spices and salt and cook 5 minutes.",
+      "Stir in the boiled (or tinned, drained) black-eyed peas with 200 ml water.",
+      "Simmer 10-12 minutes until the gravy thickens.",
+      "Stir the chopped mint into the yogurt.",
+      "Serve the lobia with roti, mint raita and coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "matar-paneer-with-roti",
+    "title": "Lighter matar paneer with roti",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "paneer",
+        "grams": 140
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 250
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 250
+      },
+      {
+        "ingredient": "onion",
+        "grams": 100
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 100
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 6
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 80
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Heat the oil, crackle the cumin and soften the onion, ginger and garlic.",
+      "Add the crushed tomatoes, ground spices and salt and cook 6-8 minutes until thick.",
+      "Stir in the peas with 150 ml water and simmer 5 minutes.",
+      "Add the cubed paneer and warm through for 3 minutes.",
+      "Take off the heat and stir in the yogurt for a creamy finish.",
+      "Scatter with coriander and serve with roti."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "nihari-style-lean-beef",
+    "title": "Nihari-style lean beef with naan",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "beef-shank-lean-raw",
+        "grams": 210
+      },
+      {
+        "ingredient": "atta",
+        "grams": 15
+      },
+      {
+        "ingredient": "onion",
+        "grams": 100
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 20
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "fennel-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "ginger-ground",
+        "grams": 2
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 3
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 3
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1
+      },
+      {
+        "ingredient": "cardamom",
+        "grams": 1
+      },
+      {
+        "ingredient": "cloves",
+        "grams": 1
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 10
+      },
+      {
+        "ingredient": "naan-whole-wheat",
+        "grams": 150
+      },
+      {
+        "ingredient": "radish-white",
+        "grams": 100
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 5
+      }
+    ],
+    "steps": [
+      "Slice the beef very thinly across the grain so it cooks quickly.",
+      "Heat the oil in a pressure cooker, brown the onion and garlic, then sear the beef.",
+      "Add all the ground spices and salt with 450 ml water and pressure-cook for 15 minutes.",
+      "Whisk the atta with a little cold water, stir it in and simmer 5 minutes until the gravy is silky.",
+      "Top with ginger matchsticks, green chilli, coriander and lemon juice.",
+      "Serve with warm naan and sliced radish."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "saag-gosht-with-brown-rice",
+    "title": "Saag gosht with brown rice",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "lamb-lean-raw",
+        "grams": 220
+      },
+      {
+        "ingredient": "spinach",
+        "grams": 300
+      },
+      {
+        "ingredient": "onion",
+        "grams": 120
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 150
+      },
+      {
+        "ingredient": "yogurt-whole",
+        "grams": 60
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 10
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "rice-brown-raw",
+        "grams": 100
+      }
+    ],
+    "steps": [
+      "Put the brown rice on to boil; it needs about 25 minutes.",
+      "Heat the oil in a pressure cooker and brown the onion, ginger and garlic.",
+      "Add the lamb cut into small cubes and sear well, then stir in the spices, salt and tomato.",
+      "Add 150 ml water and pressure-cook for 12-15 minutes until tender.",
+      "Stir in the chopped spinach and cook uncovered 5 minutes until wilted and thick.",
+      "Stir in the yogurt off the heat and serve with the rice."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "tandoori-style-chicken-with-kachumber",
+    "title": "Tandoori-style chicken with kachumber and roti",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-thigh-raw",
+        "grams": 240
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 80
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 4
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "cayenne",
+        "grams": 1
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 20
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 5
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 85
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 150
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 150
+      },
+      {
+        "ingredient": "onion",
+        "grams": 80
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Heat the grill or oven to its highest setting.",
+      "Slash the chicken and coat in the yogurt, ginger, garlic, spices, half the lemon juice, salt and oil.",
+      "Marinate for 10 minutes, then lay on a rack over a tray.",
+      "Grill for 15-18 minutes, turning once, until charred and cooked through.",
+      "Dice the cucumber, tomato and onion and dress with the remaining lemon juice and coriander.",
+      "Serve the chicken with the kachumber and warm roti."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "toor-daal-tadka-with-roti",
+    "title": "Toor daal tadka with roti and raita",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "toor-dal-raw",
+        "grams": 130
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "onion",
+        "grams": 60
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 6
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "mustard-seeds",
+        "grams": 1
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 2
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "ghee",
+        "grams": 8
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 80
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 200
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 100
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Rinse the toor daal and pressure-cook with turmeric, salt, tomato and 600 ml water for 12 minutes.",
+      "Whisk the cooked daal until smooth and simmer to the thickness you like.",
+      "Heat the ghee in a small pan and crackle the cumin and mustard seeds.",
+      "Add the onion, garlic and ginger, fry until golden, then stir in the chilli powder.",
+      "Pour the tadka over the daal and scatter with coriander.",
+      "Serve with roti and the yogurt mixed with grated cucumber."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "bhel-style-puffed-rice",
+    "title": "Bhel-style puffed rice",
+    "meal_type": "snack",
+    "servings": 2,
+    "prep_minutes": 10,
+    "tags": ["halal", "vegetarian"],
+    "ingredients": [
+      {
+        "ingredient": "puffed-rice",
+        "grams": 40
+      },
+      {
+        "ingredient": "peanuts-roasted",
+        "grams": 20
+      },
+      {
+        "ingredient": "onion",
+        "grams": 40
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 60
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 60
+      },
+      {
+        "ingredient": "tamarind",
+        "grams": 10
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 10
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 1
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Loosen the tamarind with a tablespoon of hot water and the lemon juice.",
+      "Finely dice the onion, tomato and cucumber.",
+      "Toss the puffed rice and peanuts with the vegetables, chilli powder and salt.",
+      "Pour over the tamarind dressing, toss quickly and top with coriander.",
+      "Eat immediately while the puffed rice is still crisp."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "chicken-tikka-bites",
+    "title": "Chicken tikka bites",
+    "meal_type": "snack",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 220
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 60
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 6
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 3
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 1
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 10
+      },
+      {
+        "ingredient": "salt",
+        "grams": 2
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 4
+      }
+    ],
+    "steps": [
+      "Cut the chicken into bite-size cubes.",
+      "Mix with the yogurt, ginger, garlic, spices, lemon juice, salt and oil.",
+      "Marinate for 10 minutes and heat the grill or a griddle pan until very hot.",
+      "Cook the pieces 4-5 minutes each side until lightly charred and cooked through.",
+      "Serve hot with an extra squeeze of lemon."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "cucumber-mint-raita-bowl",
+    "title": "Cucumber and mint raita bowl",
+    "meal_type": "snack",
+    "servings": 2,
+    "prep_minutes": 10,
+    "tags": ["halal", "vegetarian"],
+    "ingredients": [
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 300
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 200
+      },
+      {
+        "ingredient": "mint-leaves",
+        "grams": 10
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Grate the cucumber and squeeze out the excess water.",
+      "Toast the cumin seeds in a dry pan for 1 minute and crush them.",
+      "Whisk the yogurt until smooth and stir in the cucumber, chopped mint and salt.",
+      "Sprinkle with the cumin and black pepper and serve chilled."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "fruit-chaat",
+    "title": "Fruit chaat",
+    "meal_type": "snack",
+    "servings": 2,
+    "prep_minutes": 10,
+    "tags": ["halal", "vegetarian"],
+    "ingredients": [
+      {
+        "ingredient": "apple",
+        "grams": 150
+      },
+      {
+        "ingredient": "banana",
+        "grams": 120
+      },
+      {
+        "ingredient": "guava",
+        "grams": 100
+      },
+      {
+        "ingredient": "pomegranate",
+        "grams": 80
+      },
+      {
+        "ingredient": "orange",
+        "grams": 120
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 10
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Dice the apple and guava and slice the banana.",
+      "Peel and segment the orange, cutting the segments in half.",
+      "Toss all the fruit with the pomegranate seeds and lemon juice.",
+      "Season with the black pepper and a pinch of salt and serve straight away."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "roasted-chana-chaat",
+    "title": "Roasted chana chaat",
+    "meal_type": "snack",
+    "servings": 2,
+    "prep_minutes": 15,
+    "tags": ["halal", "vegetarian"],
+    "ingredients": [
+      {
+        "ingredient": "chickpeas-canned",
+        "grams": 260
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 4
+      },
+      {
+        "ingredient": "onion",
+        "grams": 50
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 80
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 80
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 1
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Drain the chickpeas and pat them very dry.",
+      "Toss with the oil, cumin, chilli powder and salt.",
+      "Roast in a hot dry pan (or air fryer) for 8-10 minutes, shaking often, until crisp outside.",
+      "Toss with the diced onion, tomato and cucumber.",
+      "Finish with lemon juice and coriander and eat straight away."
+    ],
+    "reviewed": false
+  }
+]

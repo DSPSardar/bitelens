@@ -1,0 +1,10 @@
+{
+  "imports": {
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@^2",
+    "@anthropic-ai/sdk": "npm:@anthropic-ai/sdk@^1",
+    "@anthropic-ai/sdk/": "npm:/@anthropic-ai/sdk@^1/",
+    "zod": "npm:zod@^4"
+  },
+  "lint": { "rules": { "tags": ["recommended"] } },
+  "fmt": { "singleQuote": true, "lineWidth": 100 }
+}
