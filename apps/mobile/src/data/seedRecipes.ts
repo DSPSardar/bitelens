@@ -12,11 +12,11 @@ const bySlug = new Map(ingredients.map((i) => [i.slug, i]));
 
 // Same free-tier order as scripts/build-seed.mjs.
 const FREE_FIRST = [
-  'anda-bhurji-with-roti',
+  'greek-yogurt-oat-berry-bowl',
   'masoor-daal-with-brown-rice',
   'lighter-chicken-karahi',
-  'chana-masala-with-rice-and-raita',
-  'fruit-chaat',
+  'chicken-burrito-rice-and-bean-bowl',
+  'apple-with-peanut-butter',
 ];
 
 export const seedRecipes: Recipe[] = (recipesJson as RecipeDef[])
@@ -32,10 +32,11 @@ export const seedRecipes: Recipe[] = (recipesJson as RecipeDef[])
     imageUrl: r.image_url ?? null,
     sortOrder: 0,
     nutrition: recipeNutrition(r, bySlug),
-    ingredients: r.ingredients.map((line) => ({
-      name: bySlug.get(line.ingredient)?.name ?? line.ingredient,
-      grams: line.grams,
-    })),
+    ingredients: r.ingredients.map((line) => {
+      // recipeNutrition above already threw if an ingredient were missing.
+      const ingredient = bySlug.get(line.ingredient) as Ingredient;
+      return { name: ingredient.name, grams: line.grams, measure: ingredient.measure };
+    }),
   }))
   .sort((a, b) => {
     const rank = (slug: string) =>
@@ -54,4 +55,5 @@ export const seedFoods: FoodItem[] = ingredients.map((i) => ({
     fat_g: i.fat_g,
     fibre_g: i.fibre_g,
   },
+  measure: i.measure,
 }));

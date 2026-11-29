@@ -4,6 +4,7 @@ import { needsCheck, parseScanResult, scaleItem, totalCalories, type ScanItem } 
 const karahi: ScanItem = {
   name: 'Chicken karahi',
   portion_grams: 250,
+  portion_text: 'about 1 cup',
   calories: 410,
   protein_g: 32,
   carbs_g: 8,
@@ -20,6 +21,12 @@ describe('parseScanResult', () => {
     });
     expect(r.ok).toBe(true);
     if (r.ok) expect(r.data.items[0]?.name).toBe('Chicken karahi');
+  });
+
+  it('accepts items without the home-measure text and fills it in as empty', () => {
+    const { portion_text: _text, ...specShape } = karahi;
+    const r = parseScanResult({ items: [specShape], total_calories: 410, notes: '' });
+    expect(r.ok && r.data.items[0]?.portion_text).toBe('');
   });
 
   it('accepts an empty list for a non-food photo', () => {

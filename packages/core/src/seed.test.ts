@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import ingredientsJson from '../../../supabase/seed/ingredients.json';
 import recipesJson from '../../../supabase/seed/recipes.json';
 import { addDays } from './calorie';
+import { kitchenAmountDetail } from './measure';
 import { checkRecipe, recipeNutrition, type Ingredient, type RecipeDef } from './nutrition';
 import {
   planDay,
@@ -33,6 +34,10 @@ describe('seed ingredients', () => {
         expect(Number.isFinite(v) && v >= 0, i.slug).toBe(true);
       }
       expect(i.kcal, i.slug).toBeLessThanOrEqual(902);
+      expect(i.measure?.one, i.slug).toBeTruthy();
+      expect(i.measure?.many, i.slug).toBeTruthy();
+      expect(i.measure?.grams, i.slug).toBeGreaterThan(0);
+      expect(['usda', 'kitchen'], i.slug).toContain(i.measure?.source);
       expect(i.protein_g + i.carbs_g + i.fat_g, i.slug).toBeLessThanOrEqual(101);
       // Calories should roughly agree with the macros (4/4/9). Fibre counts for less, so the
       // low end is worked out without it.
@@ -45,13 +50,38 @@ describe('seed ingredients', () => {
 });
 
 describe('seed recipes', () => {
-  it('has 36 recipes: 7 breakfasts, 11 lunches, 12 dinners, 6 snacks', () => {
-    expect(recipes).toHaveLength(36);
+  it('has 48 recipes: 10 breakfasts, 15 lunches, 16 dinners, 7 snacks', () => {
+    expect(recipes).toHaveLength(48);
     const count = (t: string) => recipes.filter((r) => r.meal_type === t).length;
     expect([count('breakfast'), count('lunch'), count('dinner'), count('snack')]).toEqual([
-      7, 11, 12, 6,
+      10, 15, 16, 7,
     ]);
-    expect(new Set(recipes.map((r) => r.slug)).size).toBe(36);
+    expect(new Set(recipes.map((r) => r.slug)).size).toBe(48);
+  });
+
+  it('never asks the cook to weigh anything', () => {
+    // Most people have no kitchen scale: steps use cups, spoons and pieces only.
+    const weight = /\b\d+(\.\d+)?\s?(g|kg|ml|l|oz|lb|grams?)\b/i;
+    for (const r of recipes) for (const step of r.steps) expect(step, r.slug).not.toMatch(weight);
+    // And every ingredient amount turns into a kitchen measure without a gram figure.
+    for (const r of recipes) {
+      for (const line of r.ingredients) {
+        const ingredient = bySlug.get(line.ingredient);
+        if (!ingredient) throw new Error(line.ingredient);
+        const shown = kitchenAmountDetail(line.grams, ingredient.measure);
+        expect(shown.text.length, `${r.slug} ${line.ingredient}`).toBeGreaterThan(0);
+        expect(shown.text, `${r.slug} ${line.ingredient}`).not.toMatch(weight);
+        // What the cook is told must stay close to what the nutrition was worked out from.
+        // Checked wherever it matters: lines worth more than 30 kcal for the whole recipe.
+        const kcal = (ingredient.kcal * line.grams) / 100;
+        if (kcal > 30) {
+          const drift = Math.abs(shown.grams - line.grams) / line.grams;
+          expect(drift, `${r.slug} ${line.ingredient} shows ${shown.text}`).toBeLessThanOrEqual(
+            0.2,
+          );
+        }
+      }
+    }
   });
 
   it('every recipe is halal, unreviewed, has steps, and passes the recipe rules', () => {

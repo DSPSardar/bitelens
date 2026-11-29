@@ -6,6 +6,8 @@ import { z } from 'zod';
 export const ScanItemSchema = z.object({
   name: z.string().trim().min(1).max(120),
   portion_grams: z.number().positive().max(5000),
+  // The same portion in home terms ("about 1 cup", "2 pieces"). Shown to the user; grams are not.
+  portion_text: z.string().trim().max(60).default(''),
   calories: z.number().min(0).max(10000),
   protein_g: z.number().min(0).max(1000),
   carbs_g: z.number().min(0).max(1000),
@@ -31,6 +33,7 @@ export const ScanWireSchema = z.object({
     z.object({
       name: z.string(),
       portion_grams: z.number(),
+      portion_text: z.string(),
       calories: z.number(),
       protein_g: z.number(),
       carbs_g: z.number(),

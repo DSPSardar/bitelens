@@ -9,7 +9,13 @@
     "fibre_g": 12.5,
     "source_id": 170567,
     "source_description": "Nuts, almonds",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 143,
+      "source": "usda"
+    }
   },
   {
     "slug": "apple",
@@ -21,7 +27,13 @@
     "fibre_g": 2.4,
     "source_id": 171688,
     "source_description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 182,
+      "source": "usda"
+    }
   },
   {
     "slug": "atta",
@@ -33,7 +45,31 @@
     "fibre_g": 10.7,
     "source_id": 168893,
     "source_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 120,
+      "source": "usda"
+    }
+  },
+  {
+    "slug": "avocado",
+    "name": "Avocado",
+    "kcal": 160,
+    "protein_g": 2,
+    "carbs_g": 8.53,
+    "fat_g": 14.66,
+    "fibre_g": 6.7,
+    "source_id": 171705,
+    "source_description": "Avocados, raw, all commercial varieties",
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 201,
+      "source": "usda"
+    }
   },
   {
     "slug": "banana",
@@ -45,7 +81,13 @@
     "fibre_g": 2.6,
     "source_id": 173944,
     "source_description": "Bananas, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 118,
+      "source": "usda"
+    }
   },
   {
     "slug": "barley-pearled-raw",
@@ -57,7 +99,13 @@
     "fibre_g": 15.6,
     "source_id": 170284,
     "source_description": "Barley, pearled, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 200,
+      "source": "usda"
+    }
   },
   {
     "slug": "bay-leaf",
@@ -69,7 +117,13 @@
     "fibre_g": 26.3,
     "source_id": 170917,
     "source_description": "Spices, bay leaf",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "leaf",
+      "many": "leaves",
+      "grams": 0.6,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "beef-mince-lean-raw",
@@ -81,7 +135,13 @@
     "fibre_g": 0,
     "source_id": 171790,
     "source_description": "Beef, ground, 95% lean meat / 5% fat, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 225,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "beef-round-lean-raw",
@@ -93,7 +153,13 @@
     "fibre_g": 0,
     "source_id": 171816,
     "source_description": "Beef, round, top round, steak, separable lean only, trimmed to 1/8\" fat, all grades, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "palm-sized piece",
+      "many": "palm-sized pieces",
+      "grams": 113,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "beef-shank-lean-raw",
@@ -105,7 +171,13 @@
     "fibre_g": 0,
     "source_id": 169441,
     "source_description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "palm-sized piece",
+      "many": "palm-sized pieces",
+      "grams": 113,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "bell-pepper-green",
@@ -117,7 +189,13 @@
     "fibre_g": 1.7,
     "source_id": 170427,
     "source_description": "Peppers, sweet, green, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 119,
+      "source": "usda"
+    }
   },
   {
     "slug": "bell-pepper-red",
@@ -129,7 +207,13 @@
     "fibre_g": 2.1,
     "source_id": 170108,
     "source_description": "Peppers, sweet, red, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 119,
+      "source": "usda"
+    }
   },
   {
     "slug": "besan",
@@ -141,7 +225,13 @@
     "fibre_g": 10.8,
     "source_id": 174288,
     "source_description": "Chickpea flour (besan)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 92,
+      "source": "usda"
+    }
   },
   {
     "slug": "bitter-gourd",
@@ -153,7 +243,31 @@
     "fibre_g": 2.8,
     "source_id": 168393,
     "source_description": "Balsam-pear (bitter gourd), pods, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 124,
+      "source": "usda"
+    }
+  },
+  {
+    "slug": "black-beans-cooked",
+    "name": "Black beans, boiled",
+    "kcal": 132,
+    "protein_g": 8.86,
+    "carbs_g": 23.71,
+    "fat_g": 0.54,
+    "fibre_g": 8.7,
+    "source_id": 173735,
+    "source_description": "Beans, black, mature seeds, cooked, boiled, without salt",
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 172,
+      "source": "usda"
+    }
   },
   {
     "slug": "black-eyed-peas-cooked",
@@ -165,7 +279,13 @@
     "fibre_g": 6.5,
     "source_id": 173759,
     "source_description": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 171,
+      "source": "usda"
+    }
   },
   {
     "slug": "black-eyed-peas-raw",
@@ -177,7 +297,13 @@
     "fibre_g": 10.6,
     "source_id": 173758,
     "source_description": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 167,
+      "source": "usda"
+    }
   },
   {
     "slug": "black-pepper",
@@ -189,7 +315,31 @@
     "fibre_g": 25.3,
     "source_id": 170931,
     "source_description": "Spices, pepper, black",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2.3,
+      "source": "usda"
+    }
+  },
+  {
+    "slug": "blueberries",
+    "name": "Blueberries",
+    "kcal": 57,
+    "protein_g": 0.74,
+    "carbs_g": 14.49,
+    "fat_g": 0.33,
+    "fibre_g": 2.4,
+    "source_id": 171711,
+    "source_description": "Blueberries, raw",
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 148,
+      "source": "usda"
+    }
   },
   {
     "slug": "bottle-gourd",
@@ -201,7 +351,13 @@
     "fibre_g": 0.5,
     "source_id": 169232,
     "source_description": "Gourd, white-flowered (calabash), raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 116,
+      "source": "usda"
+    }
   },
   {
     "slug": "bread-white",
@@ -213,7 +369,13 @@
     "fibre_g": 2.7,
     "source_id": 174924,
     "source_description": "Bread, white, commercially prepared (includes soft bread crumbs)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "slice",
+      "many": "slices",
+      "grams": 29,
+      "source": "usda"
+    }
   },
   {
     "slug": "bread-whole-wheat",
@@ -225,7 +387,31 @@
     "fibre_g": 6,
     "source_id": 172688,
     "source_description": "Bread, whole-wheat, commercially prepared",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "slice",
+      "many": "slices",
+      "grams": 32,
+      "source": "usda"
+    }
+  },
+  {
+    "slug": "broccoli",
+    "name": "Broccoli",
+    "kcal": 34,
+    "protein_g": 2.82,
+    "carbs_g": 6.64,
+    "fat_g": 0.37,
+    "fibre_g": 2.6,
+    "source_id": 170379,
+    "source_description": "Broccoli, raw",
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 91,
+      "source": "usda"
+    }
   },
   {
     "slug": "bulgur-dry",
@@ -237,7 +423,13 @@
     "fibre_g": 12.5,
     "source_id": 170688,
     "source_description": "Bulgur, dry",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 140,
+      "source": "usda"
+    }
   },
   {
     "slug": "butter",
@@ -249,7 +441,13 @@
     "fibre_g": 0,
     "source_id": 173410,
     "source_description": "Butter, salted",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 14.2,
+      "source": "usda"
+    }
   },
   {
     "slug": "buttermilk-low-fat",
@@ -261,7 +459,13 @@
     "fibre_g": 0,
     "source_id": 170874,
     "source_description": "Milk, buttermilk, fluid, cultured, lowfat",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 245,
+      "source": "usda"
+    }
   },
   {
     "slug": "cabbage",
@@ -273,7 +477,13 @@
     "fibre_g": 2.5,
     "source_id": 169975,
     "source_description": "Cabbage, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 89,
+      "source": "usda"
+    }
   },
   {
     "slug": "cardamom",
@@ -285,7 +495,13 @@
     "fibre_g": 28,
     "source_id": 170919,
     "source_description": "Spices, cardamom",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2,
+      "source": "usda"
+    }
   },
   {
     "slug": "carrot",
@@ -297,7 +513,13 @@
     "fibre_g": 2.8,
     "source_id": 170393,
     "source_description": "Carrots, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 61,
+      "source": "usda"
+    }
   },
   {
     "slug": "cashews",
@@ -309,7 +531,13 @@
     "fibre_g": 3.3,
     "source_id": 170162,
     "source_description": "Nuts, cashew nuts, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 137,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "cauliflower",
@@ -321,7 +549,13 @@
     "fibre_g": 2,
     "source_id": 169986,
     "source_description": "Cauliflower, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 107,
+      "source": "usda"
+    }
   },
   {
     "slug": "cayenne",
@@ -333,7 +567,13 @@
     "fibre_g": 27.2,
     "source_id": 170932,
     "source_description": "Spices, pepper, red or cayenne",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 1.8,
+      "source": "usda"
+    }
   },
   {
     "slug": "chapati",
@@ -345,7 +585,13 @@
     "fibre_g": 4.9,
     "source_id": 171844,
     "source_description": "Bread, chapati or roti, plain, commercially prepared",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "piece",
+      "many": "pieces",
+      "grams": 68,
+      "source": "usda"
+    }
   },
   {
     "slug": "chapati-whole-wheat",
@@ -357,7 +603,13 @@
     "fibre_g": 9.7,
     "source_id": 174075,
     "source_description": "Bread, chapati or roti, whole wheat, commercially prepared, frozen",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "piece",
+      "many": "pieces",
+      "grams": 43,
+      "source": "usda"
+    }
   },
   {
     "slug": "chia-seeds",
@@ -369,7 +621,13 @@
     "fibre_g": 34.4,
     "source_id": 170554,
     "source_description": "Seeds, chia seeds, dried",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 12,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "chicken-breast-raw",
@@ -381,7 +639,13 @@
     "fibre_g": 0,
     "source_id": 171077,
     "source_description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "large breast",
+      "many": "large breasts",
+      "grams": 272,
+      "source": "usda"
+    }
   },
   {
     "slug": "chicken-drumstick-raw",
@@ -393,7 +657,13 @@
     "fibre_g": 0,
     "source_id": 173614,
     "source_description": "Chicken, broilers or fryers, dark meat, drumstick, meat only, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "drumstick",
+      "many": "drumsticks",
+      "grams": 122,
+      "source": "usda"
+    }
   },
   {
     "slug": "chicken-mince-raw",
@@ -405,7 +675,13 @@
     "fibre_g": 0,
     "source_id": 171116,
     "source_description": "Chicken, ground, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 225,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "chicken-thigh-raw",
@@ -417,7 +693,13 @@
     "fibre_g": 0,
     "source_id": 173627,
     "source_description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "thigh",
+      "many": "thighs",
+      "grams": 149,
+      "source": "usda"
+    }
   },
   {
     "slug": "chickpeas-canned",
@@ -429,7 +711,13 @@
     "fibre_g": 6.4,
     "source_id": 173800,
     "source_description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "can",
+      "many": "cans",
+      "grams": 253,
+      "source": "usda"
+    }
   },
   {
     "slug": "chickpeas-cooked",
@@ -441,7 +729,13 @@
     "fibre_g": 7.6,
     "source_id": 173757,
     "source_description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 164,
+      "source": "usda"
+    }
   },
   {
     "slug": "chickpeas-raw",
@@ -453,7 +747,13 @@
     "fibre_g": 12.2,
     "source_id": 173756,
     "source_description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 200,
+      "source": "usda"
+    }
   },
   {
     "slug": "chilli-powder",
@@ -465,7 +765,13 @@
     "fibre_g": 34.8,
     "source_id": 171319,
     "source_description": "Spices, chili powder",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2.7,
+      "source": "usda"
+    }
   },
   {
     "slug": "cinnamon",
@@ -477,7 +783,13 @@
     "fibre_g": 53.1,
     "source_id": 171320,
     "source_description": "Spices, cinnamon, ground",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2.6,
+      "source": "usda"
+    }
   },
   {
     "slug": "cloves",
@@ -489,7 +801,13 @@
     "fibre_g": 33.9,
     "source_id": 171321,
     "source_description": "Spices, cloves, ground",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2.1,
+      "source": "usda"
+    }
   },
   {
     "slug": "coconut-desiccated",
@@ -501,7 +819,13 @@
     "fibre_g": 16.3,
     "source_id": 170170,
     "source_description": "Nuts, coconut meat, dried (desiccated), not sweetened",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 5,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "coconut-milk",
@@ -513,7 +837,13 @@
     "fibre_g": 2.2,
     "source_id": 170172,
     "source_description": "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 240,
+      "source": "usda"
+    }
   },
   {
     "slug": "cod-raw",
@@ -525,7 +855,13 @@
     "fibre_g": 0,
     "source_id": 171955,
     "source_description": "Fish, cod, Atlantic, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "fillet",
+      "many": "fillets",
+      "grams": 231,
+      "source": "usda"
+    }
   },
   {
     "slug": "coriander-leaves",
@@ -537,7 +873,13 @@
     "fibre_g": 2.8,
     "source_id": 169997,
     "source_description": "Coriander (cilantro) leaves, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 16,
+      "source": "usda"
+    }
   },
   {
     "slug": "coriander-seeds",
@@ -549,7 +891,13 @@
     "fibre_g": 41.9,
     "source_id": 170922,
     "source_description": "Spices, coriander seed",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 1.8,
+      "source": "usda"
+    }
   },
   {
     "slug": "cottage-cheese-low-fat",
@@ -561,7 +909,13 @@
     "fibre_g": 0,
     "source_id": 173417,
     "source_description": "Cheese, cottage, lowfat, 1% milkfat",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 226,
+      "source": "usda"
+    }
   },
   {
     "slug": "cucumber",
@@ -573,7 +927,13 @@
     "fibre_g": 0.5,
     "source_id": 168409,
     "source_description": "Cucumber, with peel, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 301,
+      "source": "usda"
+    }
   },
   {
     "slug": "cumin-seeds",
@@ -585,7 +945,13 @@
     "fibre_g": 10.5,
     "source_id": 170923,
     "source_description": "Spices, cumin seed",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2.1,
+      "source": "usda"
+    }
   },
   {
     "slug": "curry-powder",
@@ -597,7 +963,13 @@
     "fibre_g": 53.2,
     "source_id": 170924,
     "source_description": "Spices, curry powder",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2,
+      "source": "usda"
+    }
   },
   {
     "slug": "dates-medjool",
@@ -609,7 +981,13 @@
     "fibre_g": 6.7,
     "source_id": 168191,
     "source_description": "Dates, medjool",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "date",
+      "many": "dates",
+      "grams": 24,
+      "source": "usda"
+    }
   },
   {
     "slug": "egg-hard-boiled",
@@ -621,7 +999,13 @@
     "fibre_g": 0,
     "source_id": 173424,
     "source_description": "Egg, whole, cooked, hard-boiled",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "large",
+      "many": "large",
+      "grams": 50,
+      "source": "usda"
+    }
   },
   {
     "slug": "egg-white-raw",
@@ -633,7 +1017,13 @@
     "fibre_g": 0,
     "source_id": 172183,
     "source_description": "Egg, white, raw, fresh",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "large",
+      "many": "large",
+      "grams": 33,
+      "source": "usda"
+    }
   },
   {
     "slug": "egg-whole-raw",
@@ -645,7 +1035,13 @@
     "fibre_g": 0,
     "source_id": 171287,
     "source_description": "Egg, whole, raw, fresh",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "large",
+      "many": "large",
+      "grams": 50,
+      "source": "usda"
+    }
   },
   {
     "slug": "eggplant",
@@ -657,7 +1053,13 @@
     "fibre_g": 3,
     "source_id": 169228,
     "source_description": "Eggplant, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 82,
+      "source": "usda"
+    }
   },
   {
     "slug": "fennel-seeds",
@@ -669,7 +1071,13 @@
     "fibre_g": 39.8,
     "source_id": 171323,
     "source_description": "Spices, fennel seed",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2,
+      "source": "usda"
+    }
   },
   {
     "slug": "fenugreek-seeds",
@@ -681,7 +1089,13 @@
     "fibre_g": 24.6,
     "source_id": 171324,
     "source_description": "Spices, fenugreek seed",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 3.7,
+      "source": "usda"
+    }
   },
   {
     "slug": "flaxseed",
@@ -693,7 +1107,13 @@
     "fibre_g": 27.3,
     "source_id": 169414,
     "source_description": "Seeds, flaxseed",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 10.3,
+      "source": "usda"
+    }
   },
   {
     "slug": "garlic",
@@ -705,7 +1125,13 @@
     "fibre_g": 2.1,
     "source_id": 169230,
     "source_description": "Garlic, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "clove",
+      "many": "cloves",
+      "grams": 3,
+      "source": "usda"
+    }
   },
   {
     "slug": "ghee",
@@ -717,7 +1143,13 @@
     "fibre_g": 0,
     "source_id": 171314,
     "source_description": "Butter, Clarified butter (ghee)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 13,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "ginger",
@@ -729,7 +1161,13 @@
     "fibre_g": 2,
     "source_id": 169231,
     "source_description": "Ginger root, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2,
+      "source": "usda"
+    }
   },
   {
     "slug": "ginger-ground",
@@ -741,7 +1179,13 @@
     "fibre_g": 14.1,
     "source_id": 170926,
     "source_description": "Spices, ginger, ground",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 1.8,
+      "source": "usda"
+    }
   },
   {
     "slug": "goat-raw",
@@ -753,7 +1197,13 @@
     "fibre_g": 0,
     "source_id": 175303,
     "source_description": "Game meat, goat, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "palm-sized portion",
+      "many": "palm-sized portions",
+      "grams": 113,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "greek-yogurt-low-fat",
@@ -765,7 +1215,13 @@
     "fibre_g": 0,
     "source_id": 170903,
     "source_description": "Yogurt, Greek, plain, lowfat",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 245,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "greek-yogurt-nonfat",
@@ -777,7 +1233,13 @@
     "fibre_g": 0,
     "source_id": 170894,
     "source_description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 245,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "green-beans",
@@ -789,7 +1251,13 @@
     "fibre_g": 2.7,
     "source_id": 169961,
     "source_description": "Beans, snap, green, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 100,
+      "source": "usda"
+    }
   },
   {
     "slug": "green-chilli",
@@ -801,7 +1269,13 @@
     "fibre_g": 1.5,
     "source_id": 170497,
     "source_description": "Peppers, hot chili, green, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "small chilli",
+      "many": "small chillies",
+      "grams": 5,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "guava",
@@ -813,7 +1287,13 @@
     "fibre_g": 5.4,
     "source_id": 173044,
     "source_description": "Guavas, common, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 55,
+      "source": "usda"
+    }
   },
   {
     "slug": "honey",
@@ -825,7 +1305,13 @@
     "fibre_g": 0.2,
     "source_id": 169640,
     "source_description": "Honey",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 21,
+      "source": "usda"
+    }
   },
   {
     "slug": "kidney-beans-cooked",
@@ -837,7 +1323,13 @@
     "fibre_g": 7.4,
     "source_id": 175194,
     "source_description": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 177,
+      "source": "usda"
+    }
   },
   {
     "slug": "kidney-beans-raw",
@@ -849,7 +1341,13 @@
     "fibre_g": 15.2,
     "source_id": 173744,
     "source_description": "Beans, kidney, red, mature seeds, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 184,
+      "source": "usda"
+    }
   },
   {
     "slug": "lamb-lean-raw",
@@ -861,7 +1359,13 @@
     "fibre_g": 0,
     "source_id": 172508,
     "source_description": "Lamb, cubed for stew or kabob (leg and shoulder), separable lean only, trimmed to 1/4\" fat, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "palm-sized portion",
+      "many": "palm-sized portions",
+      "grams": 113,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "lamb-mince-raw",
@@ -873,7 +1377,13 @@
     "fibre_g": 0,
     "source_id": 174370,
     "source_description": "Lamb, ground, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 225,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "lemon-juice",
@@ -885,7 +1395,13 @@
     "fibre_g": 0.3,
     "source_id": 167747,
     "source_description": "Lemon juice, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 15.25,
+      "source": "usda"
+    }
   },
   {
     "slug": "lentils-brown-raw",
@@ -897,7 +1413,13 @@
     "fibre_g": 10.7,
     "source_id": 172420,
     "source_description": "Lentils, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 192,
+      "source": "usda"
+    }
   },
   {
     "slug": "lentils-cooked",
@@ -909,7 +1431,13 @@
     "fibre_g": 7.9,
     "source_id": 172421,
     "source_description": "Lentils, mature seeds, cooked, boiled, without salt",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 198,
+      "source": "usda"
+    }
   },
   {
     "slug": "lettuce-romaine",
@@ -921,7 +1449,13 @@
     "fibre_g": 2.1,
     "source_id": 169247,
     "source_description": "Lettuce, cos or romaine, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 47,
+      "source": "usda"
+    }
   },
   {
     "slug": "lime-juice",
@@ -933,7 +1467,13 @@
     "fibre_g": 0.4,
     "source_id": 168156,
     "source_description": "Lime juice, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 15.12,
+      "source": "usda"
+    }
   },
   {
     "slug": "mango",
@@ -945,7 +1485,13 @@
     "fibre_g": 1.6,
     "source_id": 169910,
     "source_description": "Mangos, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 165,
+      "source": "usda"
+    }
   },
   {
     "slug": "masoor-dal-raw",
@@ -957,7 +1503,13 @@
     "fibre_g": 10.8,
     "source_id": 174284,
     "source_description": "Lentils, pink or red, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 192,
+      "source": "usda"
+    }
   },
   {
     "slug": "milk-low-fat",
@@ -969,7 +1521,13 @@
     "fibre_g": 0,
     "source_id": 170872,
     "source_description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 244,
+      "source": "usda"
+    }
   },
   {
     "slug": "milk-skim",
@@ -981,7 +1539,13 @@
     "fibre_g": 0,
     "source_id": 171269,
     "source_description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 245,
+      "source": "usda"
+    }
   },
   {
     "slug": "milk-whole",
@@ -993,7 +1557,13 @@
     "fibre_g": 0,
     "source_id": 171265,
     "source_description": "Milk, whole, 3.25% milkfat, with added vitamin D",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 244,
+      "source": "usda"
+    }
   },
   {
     "slug": "millet-raw",
@@ -1005,7 +1575,13 @@
     "fibre_g": 8.5,
     "source_id": 169702,
     "source_description": "Millet, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 200,
+      "source": "usda"
+    }
   },
   {
     "slug": "mint-leaves",
@@ -1017,7 +1593,13 @@
     "fibre_g": 6.8,
     "source_id": 173475,
     "source_description": "Spearmint, fresh",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 5.7,
+      "source": "usda"
+    }
   },
   {
     "slug": "moong-cooked",
@@ -1029,7 +1611,13 @@
     "fibre_g": 7.6,
     "source_id": 174257,
     "source_description": "Mung beans, mature seeds, cooked, boiled, without salt",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 202,
+      "source": "usda"
+    }
   },
   {
     "slug": "moong-dal-raw",
@@ -1041,7 +1629,13 @@
     "fibre_g": 16.3,
     "source_id": 174256,
     "source_description": "Mung beans, mature seeds, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 207,
+      "source": "usda"
+    }
   },
   {
     "slug": "moong-sprouts",
@@ -1053,7 +1647,13 @@
     "fibre_g": 1.8,
     "source_id": 169957,
     "source_description": "Mung beans, mature seeds, sprouted, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 104,
+      "source": "usda"
+    }
   },
   {
     "slug": "mushrooms",
@@ -1065,7 +1665,13 @@
     "fibre_g": 1,
     "source_id": 169251,
     "source_description": "Mushrooms, white, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 70,
+      "source": "usda"
+    }
   },
   {
     "slug": "mustard-greens",
@@ -1077,7 +1683,13 @@
     "fibre_g": 3.2,
     "source_id": 169256,
     "source_description": "Mustard greens, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 56,
+      "source": "usda"
+    }
   },
   {
     "slug": "mustard-seeds",
@@ -1089,7 +1701,13 @@
     "fibre_g": 12.2,
     "source_id": 170929,
     "source_description": "Spices, mustard seed, ground",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2,
+      "source": "usda"
+    }
   },
   {
     "slug": "naan",
@@ -1101,7 +1719,13 @@
     "fibre_g": 2.2,
     "source_id": 171845,
     "source_description": "Bread, naan, plain, commercially prepared, refrigerated",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "piece",
+      "many": "pieces",
+      "grams": 90,
+      "source": "usda"
+    }
   },
   {
     "slug": "naan-whole-wheat",
@@ -1113,7 +1737,13 @@
     "fibre_g": 4.8,
     "source_id": 174077,
     "source_description": "Bread, naan, whole wheat, commercially prepared, refrigerated",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "piece",
+      "many": "pieces",
+      "grams": 106,
+      "source": "usda"
+    }
   },
   {
     "slug": "oats",
@@ -1125,7 +1755,13 @@
     "fibre_g": 10.1,
     "source_id": 173904,
     "source_description": "Cereals, oats, regular and quick, not fortified, dry",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 81,
+      "source": "usda"
+    }
   },
   {
     "slug": "oil-canola",
@@ -1137,7 +1773,13 @@
     "fibre_g": 0,
     "source_id": 172336,
     "source_description": "Oil, canola",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 14,
+      "source": "usda"
+    }
   },
   {
     "slug": "oil-mustard",
@@ -1149,7 +1791,13 @@
     "fibre_g": 0,
     "source_id": 172337,
     "source_description": "Oil, mustard",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 14,
+      "source": "usda"
+    }
   },
   {
     "slug": "oil-olive",
@@ -1161,7 +1809,13 @@
     "fibre_g": 0,
     "source_id": 171413,
     "source_description": "Oil, olive, salad or cooking",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 13.5,
+      "source": "usda"
+    }
   },
   {
     "slug": "oil-sunflower",
@@ -1173,7 +1827,13 @@
     "fibre_g": 0,
     "source_id": 171025,
     "source_description": "Oil, sunflower, linoleic, (approx. 65%)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 13.6,
+      "source": "usda"
+    }
   },
   {
     "slug": "okra",
@@ -1185,7 +1845,13 @@
     "fibre_g": 3.2,
     "source_id": 169260,
     "source_description": "Okra, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 100,
+      "source": "usda"
+    }
   },
   {
     "slug": "onion",
@@ -1197,7 +1863,13 @@
     "fibre_g": 1.7,
     "source_id": 170000,
     "source_description": "Onions, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 110,
+      "source": "usda"
+    }
   },
   {
     "slug": "orange",
@@ -1209,7 +1881,13 @@
     "fibre_g": 2.4,
     "source_id": 169097,
     "source_description": "Oranges, raw, all commercial varieties",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 131,
+      "source": "usda"
+    }
   },
   {
     "slug": "paneer",
@@ -1221,7 +1899,13 @@
     "fibre_g": 0,
     "source_id": 2705740,
     "source_description": "Cheese, paneer",
-    "source_dataset": "FNDDS (Survey)"
+    "source_dataset": "FNDDS (Survey)",
+    "measure": {
+      "one": "matchbox-sized piece",
+      "many": "matchbox-sized pieces",
+      "grams": 30,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "papaya",
@@ -1233,7 +1917,13 @@
     "fibre_g": 1.7,
     "source_id": 169926,
     "source_description": "Papayas, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 145,
+      "source": "usda"
+    }
   },
   {
     "slug": "paprika",
@@ -1245,7 +1935,31 @@
     "fibre_g": 34.9,
     "source_id": 171329,
     "source_description": "Spices, paprika",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 2.3,
+      "source": "usda"
+    }
+  },
+  {
+    "slug": "pasta-whole-wheat-dry",
+    "name": "Whole-wheat pasta, dry",
+    "kcal": 352,
+    "protein_g": 13.87,
+    "carbs_g": 73.37,
+    "fat_g": 2.93,
+    "fibre_g": 9.2,
+    "source_id": 169738,
+    "source_description": "Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)",
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 95,
+      "source": "usda"
+    }
   },
   {
     "slug": "peanut-butter",
@@ -1257,7 +1971,13 @@
     "fibre_g": 5,
     "source_id": 172470,
     "source_description": "Peanut butter, smooth style, without salt",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 16,
+      "source": "usda"
+    }
   },
   {
     "slug": "peanuts-raw",
@@ -1269,7 +1989,13 @@
     "fibre_g": 8.5,
     "source_id": 172430,
     "source_description": "Peanuts, all types, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 146,
+      "source": "usda"
+    }
   },
   {
     "slug": "peanuts-roasted",
@@ -1281,7 +2007,13 @@
     "fibre_g": 8.4,
     "source_id": 173806,
     "source_description": "Peanuts, all types, dry-roasted, without salt",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 146,
+      "source": "usda"
+    }
   },
   {
     "slug": "pear",
@@ -1293,7 +2025,13 @@
     "fibre_g": 3.1,
     "source_id": 169118,
     "source_description": "Pears, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 178,
+      "source": "usda"
+    }
   },
   {
     "slug": "peas-green-frozen",
@@ -1305,7 +2043,13 @@
     "fibre_g": 4.5,
     "source_id": 170016,
     "source_description": "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 134,
+      "source": "usda"
+    }
   },
   {
     "slug": "peas-green-raw",
@@ -1317,7 +2061,13 @@
     "fibre_g": 5.7,
     "source_id": 170419,
     "source_description": "Peas, green, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 145,
+      "source": "usda"
+    }
   },
   {
     "slug": "pistachios",
@@ -1329,7 +2079,13 @@
     "fibre_g": 10.6,
     "source_id": 170184,
     "source_description": "Nuts, pistachio nuts, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 123,
+      "source": "usda"
+    }
   },
   {
     "slug": "pita-whole-wheat",
@@ -1341,7 +2097,13 @@
     "fibre_g": 6.1,
     "source_id": 174916,
     "source_description": "Bread, pita, whole-wheat",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "large",
+      "many": "large",
+      "grams": 64,
+      "source": "usda"
+    }
   },
   {
     "slug": "pomegranate",
@@ -1353,7 +2115,13 @@
     "fibre_g": 4,
     "source_id": 169134,
     "source_description": "Pomegranates, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 174,
+      "source": "usda"
+    }
   },
   {
     "slug": "potato",
@@ -1365,7 +2133,13 @@
     "fibre_g": 2.1,
     "source_id": 170026,
     "source_description": "Potatoes, flesh and skin, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 213,
+      "source": "usda"
+    }
   },
   {
     "slug": "puffed-rice",
@@ -1377,7 +2151,13 @@
     "fibre_g": 1.7,
     "source_id": 173912,
     "source_description": "Cereals ready-to-eat, rice, puffed, fortified",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 14,
+      "source": "usda"
+    }
   },
   {
     "slug": "pumpkin-seeds",
@@ -1389,7 +2169,13 @@
     "fibre_g": 6,
     "source_id": 170556,
     "source_description": "Seeds, pumpkin and squash seed kernels, dried",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 8.06,
+      "source": "usda"
+    }
   },
   {
     "slug": "radish-white",
@@ -1401,7 +2187,13 @@
     "fibre_g": 1.6,
     "source_id": 168451,
     "source_description": "Radishes, oriental, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 116,
+      "source": "usda"
+    }
   },
   {
     "slug": "raisins",
@@ -1413,7 +2205,13 @@
     "fibre_g": 4.5,
     "source_id": 168165,
     "source_description": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 145,
+      "source": "usda"
+    }
   },
   {
     "slug": "rice-brown-cooked",
@@ -1425,7 +2223,13 @@
     "fibre_g": 1.6,
     "source_id": 169704,
     "source_description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 202,
+      "source": "usda"
+    }
   },
   {
     "slug": "rice-brown-raw",
@@ -1437,7 +2241,13 @@
     "fibre_g": 3.6,
     "source_id": 169703,
     "source_description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 185,
+      "source": "usda"
+    }
   },
   {
     "slug": "rice-white-cooked",
@@ -1449,7 +2259,13 @@
     "fibre_g": 0.4,
     "source_id": 168878,
     "source_description": "Rice, white, long-grain, regular, enriched, cooked",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 158,
+      "source": "usda"
+    }
   },
   {
     "slug": "rice-white-raw",
@@ -1461,7 +2277,13 @@
     "fibre_g": 1.3,
     "source_id": 168877,
     "source_description": "Rice, white, long-grain, regular, raw, enriched",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 185,
+      "source": "usda"
+    }
   },
   {
     "slug": "salmon-raw",
@@ -1473,7 +2295,13 @@
     "fibre_g": 0,
     "source_id": 175167,
     "source_description": "Fish, salmon, Atlantic, farmed, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "small fillet",
+      "many": "small fillets",
+      "grams": 113,
+      "source": "kitchen"
+    }
   },
   {
     "slug": "salt",
@@ -1485,7 +2313,13 @@
     "fibre_g": 0,
     "source_id": 173468,
     "source_description": "Salt, table",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 6,
+      "source": "usda"
+    }
   },
   {
     "slug": "semolina",
@@ -1497,7 +2331,13 @@
     "fibre_g": 3.9,
     "source_id": 169715,
     "source_description": "Semolina, enriched",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 167,
+      "source": "usda"
+    }
   },
   {
     "slug": "sesame-seeds",
@@ -1509,7 +2349,13 @@
     "fibre_g": 11.8,
     "source_id": 170150,
     "source_description": "Seeds, sesame seeds, whole, dried",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 9,
+      "source": "usda"
+    }
   },
   {
     "slug": "shrimp-raw",
@@ -1521,7 +2367,13 @@
     "fibre_g": 0,
     "source_id": 174210,
     "source_description": "Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 6,
+      "source": "usda"
+    }
   },
   {
     "slug": "spinach",
@@ -1533,7 +2385,13 @@
     "fibre_g": 2.2,
     "source_id": 168462,
     "source_description": "Spinach, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 30,
+      "source": "usda"
+    }
   },
   {
     "slug": "spinach-frozen",
@@ -1545,7 +2403,13 @@
     "fibre_g": 2.9,
     "source_id": 169287,
     "source_description": "Spinach, frozen, chopped or leaf, unprepared (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 156,
+      "source": "usda"
+    }
   },
   {
     "slug": "split-peas-cooked",
@@ -1557,7 +2421,13 @@
     "fibre_g": 8.3,
     "source_id": 172429,
     "source_description": "Peas, split, mature seeds, cooked, boiled, without salt",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 196,
+      "source": "usda"
+    }
   },
   {
     "slug": "split-peas-raw",
@@ -1569,7 +2439,13 @@
     "fibre_g": 22.2,
     "source_id": 172428,
     "source_description": "Peas, green, split, mature seeds, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 196,
+      "source": "usda"
+    }
   },
   {
     "slug": "spring-onion",
@@ -1581,7 +2457,13 @@
     "fibre_g": 2.6,
     "source_id": 170005,
     "source_description": "Onions, spring or scallions (includes tops and bulb), raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 15,
+      "source": "usda"
+    }
   },
   {
     "slug": "strawberries",
@@ -1593,7 +2475,13 @@
     "fibre_g": 2,
     "source_id": 167762,
     "source_description": "Strawberries, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 152,
+      "source": "usda"
+    }
   },
   {
     "slug": "sugar",
@@ -1605,7 +2493,13 @@
     "fibre_g": 0,
     "source_id": 169655,
     "source_description": "Sugars, granulated",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 4.2,
+      "source": "usda"
+    }
   },
   {
     "slug": "sweet-potato",
@@ -1617,7 +2511,31 @@
     "fibre_g": 3,
     "source_id": 168482,
     "source_description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 130,
+      "source": "usda"
+    }
+  },
+  {
+    "slug": "sweetcorn-frozen",
+    "name": "Sweetcorn kernels, frozen",
+    "kcal": 88,
+    "protein_g": 3.02,
+    "carbs_g": 20.71,
+    "fat_g": 0.78,
+    "fibre_g": 2.1,
+    "source_id": 168398,
+    "source_description": "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared (Includes foods for USDA's Food Distribution Program)",
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 136,
+      "source": "usda"
+    }
   },
   {
     "slug": "tamarind",
@@ -1629,7 +2547,13 @@
     "fibre_g": 5.1,
     "source_id": 167763,
     "source_description": "Tamarinds, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 120,
+      "source": "usda"
+    }
   },
   {
     "slug": "tea-black-brewed",
@@ -1641,7 +2565,13 @@
     "fibre_g": 0,
     "source_id": 173227,
     "source_description": "Beverages, tea, black, brewed, prepared with tap water",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 237,
+      "source": "usda"
+    }
   },
   {
     "slug": "tilapia-raw",
@@ -1653,7 +2583,13 @@
     "fibre_g": 0,
     "source_id": 175176,
     "source_description": "Fish, tilapia, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "fillet",
+      "many": "fillets",
+      "grams": 116,
+      "source": "usda"
+    }
   },
   {
     "slug": "tofu-firm",
@@ -1665,7 +2601,13 @@
     "fibre_g": 2.3,
     "source_id": 172475,
     "source_description": "Tofu, raw, firm, prepared with calcium sulfate",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 252,
+      "source": "usda"
+    }
   },
   {
     "slug": "tomato",
@@ -1677,7 +2619,13 @@
     "fibre_g": 1.2,
     "source_id": 170457,
     "source_description": "Tomatoes, red, ripe, raw, year round average",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 123,
+      "source": "usda"
+    }
   },
   {
     "slug": "tomato-paste",
@@ -1689,7 +2637,13 @@
     "fibre_g": 4.1,
     "source_id": 170459,
     "source_description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 16,
+      "source": "usda"
+    }
   },
   {
     "slug": "tomatoes-crushed-canned",
@@ -1701,7 +2655,13 @@
     "fibre_g": 1.9,
     "source_id": 170501,
     "source_description": "Tomatoes, crushed, canned",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 242,
+      "source": "usda"
+    }
   },
   {
     "slug": "toor-dal-raw",
@@ -1713,7 +2673,13 @@
     "fibre_g": 15,
     "source_id": 172436,
     "source_description": "Pigeon peas (red gram), mature seeds, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 205,
+      "source": "usda"
+    }
   },
   {
     "slug": "tuna-canned-water",
@@ -1725,7 +2691,13 @@
     "fibre_g": 0,
     "source_id": 171986,
     "source_description": "Fish, tuna, light, canned in water, without salt, drained solids",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "can",
+      "many": "cans",
+      "grams": 165,
+      "source": "usda"
+    }
   },
   {
     "slug": "turmeric",
@@ -1737,7 +2709,13 @@
     "fibre_g": 22.7,
     "source_id": 172231,
     "source_description": "Spices, turmeric, ground",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tsp",
+      "many": "tsp",
+      "grams": 3,
+      "source": "usda"
+    }
   },
   {
     "slug": "turnip",
@@ -1749,7 +2727,13 @@
     "fibre_g": 1.8,
     "source_id": 170465,
     "source_description": "Turnips, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 122,
+      "source": "usda"
+    }
   },
   {
     "slug": "urad-dal-raw",
@@ -1761,7 +2745,13 @@
     "fibre_g": 18.3,
     "source_id": 174259,
     "source_description": "Mungo beans, mature seeds, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 207,
+      "source": "usda"
+    }
   },
   {
     "slug": "vermicelli-dry",
@@ -1773,7 +2763,13 @@
     "fibre_g": 3.2,
     "source_id": 169736,
     "source_description": "Pasta, dry, enriched",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 91,
+      "source": "usda"
+    }
   },
   {
     "slug": "vinegar",
@@ -1785,7 +2781,13 @@
     "fibre_g": 0,
     "source_id": 172237,
     "source_description": "Vinegar, distilled",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "tbsp",
+      "many": "tbsp",
+      "grams": 14.9,
+      "source": "usda"
+    }
   },
   {
     "slug": "walnuts",
@@ -1797,7 +2799,13 @@
     "fibre_g": 6.7,
     "source_id": 170187,
     "source_description": "Nuts, walnuts, english",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 117,
+      "source": "usda"
+    }
   },
   {
     "slug": "yogurt-low-fat",
@@ -1809,7 +2817,13 @@
     "fibre_g": 0,
     "source_id": 170886,
     "source_description": "Yogurt, plain, low fat",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 245,
+      "source": "usda"
+    }
   },
   {
     "slug": "yogurt-whole",
@@ -1821,7 +2835,13 @@
     "fibre_g": 0,
     "source_id": 171284,
     "source_description": "Yogurt, plain, whole milk",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "cup",
+      "many": "cups",
+      "grams": 245,
+      "source": "usda"
+    }
   },
   {
     "slug": "zucchini",
@@ -1833,6 +2853,12 @@
     "fibre_g": 1,
     "source_id": 169291,
     "source_description": "Squash, summer, zucchini, includes skin, raw",
-    "source_dataset": "SR Legacy"
+    "source_dataset": "SR Legacy",
+    "measure": {
+      "one": "medium",
+      "many": "medium",
+      "grams": 196,
+      "source": "usda"
+    }
   }
 ]

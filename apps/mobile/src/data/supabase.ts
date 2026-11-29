@@ -9,6 +9,7 @@ import {
   type DayPlan,
   type MealType,
   type Tier,
+  type KitchenMeasure,
 } from '@bitelens/core';
 import { compressPhoto } from '../lib/image';
 import type { Backend, Goal, MealLog, Profile, Recipe, ScanOutcome } from './types';
@@ -17,6 +18,21 @@ const BUCKET = 'meal-photos';
 const day = (timestamp: string): string => timestamp.slice(0, 10);
 /** Noon UTC keeps a calendar date on the same day in every time zone the app targets. */
 const atNoon = (date: string): string => `${date}T12:00:00Z`;
+
+interface MeasuredRow {
+  name: string;
+  measure_one: string;
+  measure_many: string;
+  measure_grams: number;
+}
+
+function measureOf(row: Omit<MeasuredRow, 'name'> | null): KitchenMeasure {
+  return {
+    one: row?.measure_one ?? 'piece',
+    many: row?.measure_many ?? 'pieces',
+    grams: Number(row?.measure_grams ?? 100),
+  };
+}
 
 function fail(error: { message: string } | null): void {
   if (error) throw new Error(error.message);
@@ -176,7 +192,9 @@ export function createSupabaseBackend(url: string, anonKey: string): Backend {
       const [recipes, nutrition] = await Promise.all([
         db
           .from('recipes')
-          .select('*, recipe_ingredients(grams, ingredients(name))')
+          .select(
+            '*, recipe_ingredients(grams, ingredients(name, measure_one, measure_many, measure_grams))',
+          )
           .order('sort_order'),
         db.from('recipe_nutrition').select('*'),
       ]);
@@ -204,9 +222,10 @@ export function createSupabaseBackend(url: string, anonKey: string): Backend {
             fibre_g: Number(n?.fibre_g ?? 0),
           },
           ingredients: (r.recipe_ingredients ?? []).map(
-            (line: { grams: number; ingredients: { name: string } | null }) => ({
+            (line: { grams: number; ingredients: MeasuredRow | null }) => ({
               name: line.ingredients?.name ?? '',
               grams: Number(line.grams),
+              measure: measureOf(line.ingredients),
             }),
           ),
         };
@@ -215,7 +234,9 @@ export function createSupabaseBackend(url: string, anonKey: string): Backend {
     listFoods: async () => {
       const { data, error } = await db
         .from('ingredients')
-        .select('slug, name, kcal, protein_g, carbs_g, fat_g, fibre_g')
+        .select(
+          'slug, name, kcal, protein_g, carbs_g, fat_g, fibre_g, measure_one, measure_many, measure_grams',
+        )
         .order('name');
       fail(error);
       return (data ?? []).map((i) => ({
@@ -228,6 +249,7 @@ export function createSupabaseBackend(url: string, anonKey: string): Backend {
           fat_g: Number(i.fat_g),
           fibre_g: Number(i.fibre_g),
         },
+        measure: measureOf(i),
       }));
     },
 

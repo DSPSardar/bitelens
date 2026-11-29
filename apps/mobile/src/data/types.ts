@@ -4,6 +4,7 @@ import type {
   DeficitLevel,
   HeightUnit,
   IsoDate,
+  KitchenMeasure,
   Limits,
   MealType,
   MedicalCondition,
@@ -56,7 +57,7 @@ export interface Recipe {
   imageUrl: string | null;
   sortOrder: number;
   nutrition: Nutrition;
-  ingredients: { name: string; grams: number }[];
+  ingredients: { name: string; grams: number; measure: KitchenMeasure }[];
 }
 
 export interface FoodItem {
@@ -64,6 +65,7 @@ export interface FoodItem {
   name: string;
   /** per 100 g */
   nutrition: Nutrition;
+  measure: KitchenMeasure;
 }
 
 export interface LogItem {

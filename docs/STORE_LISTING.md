@@ -8,26 +8,26 @@ submitting.
 
 - **Name:** BiteLens **(pending the trademark and store-name check)**
 - **Subtitle (App Store, 30 characters max):** Snap your plate. Know your date
-- **Short description (Google Play, 80 characters max):** Photo calorie counter for desi food, with an estimated goal date.
+- **Short description (Google Play, 80 characters max):** Photo calorie counter for any cuisine, with an estimated goal date.
 
 ## Promotional text (App Store, 170 characters max)
 
-Take a photo of your daal, karahi or biryani and see the estimated calories. Get a daily calorie target and an estimated date for reaching your goal weight.
+Take a photo of any meal, from any kitchen, and see the estimated calories. Get a daily calorie target and an estimated date for reaching your goal weight.
 
 ## Description
 
 **Snap your plate. Know your date.**
 
-BiteLens is a calorie tracker made for people who eat South Asian food.
+BiteLens is a calorie tracker for the food you already eat, wherever you are in the world.
 
 **Snap your plate**
-Take a photo of your meal. BiteLens names each food and estimates its calories, including the oil and ghee that other trackers miss. Daal, karahi, biryani, chapati, nihari: they are all here, with realistic portions. Every figure is an estimate that you can correct with a simple slider.
+Take a photo of your meal. BiteLens names each food and estimates its calories, including the oil, butter and sauces that other trackers miss. It knows food from every kitchen: curry and chapati, jollof and stew, stir-fry and noodles, tacos, pasta and salads. Every figure is an estimate that you can correct with a simple slider.
 
 **Know your date**
 Tell us your height, weight and goal. BiteLens works out your daily calories and shows an estimated date range for reaching your goal weight. Weigh in as you go and the estimate updates.
 
-**Eat food you know**
-Browse lighter versions of the dishes you already cook, all halal, all 30 minutes or less, with a step-by-step cooking mode. Nutrition is worked out from the ingredients.
+**Cook without a scale**
+Browse high-protein, high-fibre recipes from around the world, all 30 minutes or less, with a step-by-step cooking mode. Amounts are in cups, spoons and pieces, so you never need to weigh anything. All recipes are halal.
 
 **Built to be safe**
 
@@ -55,7 +55,7 @@ BiteLens gives general information, not medical advice. Calorie figures and goal
 
 ## Keywords (App Store, 100 characters max)
 
-calorie counter,desi food,halal,weight loss,food scanner,daal,biryani,roti,meal planner,diet
+calorie counter,weight loss,food scanner,meal planner,diet,healthy recipes,halal,macro tracker
 
 ## Category
 
@@ -78,7 +78,7 @@ Take these on a real device or simulator once a build exists, in light mode, wit
 photography in place of the placeholders:
 
 1. Your date — the estimated goal date range
-2. Scan — the confirm screen with a desi meal
+2. Scan — the confirm screen with a home-cooked meal
 3. Today — the calories-left ring and today's meals
 4. Recipes — the recipe list
 5. Progress — the weight chart and how the date has moved

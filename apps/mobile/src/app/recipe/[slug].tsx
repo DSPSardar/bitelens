@@ -1,7 +1,7 @@
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
-import { recipeUnlocked } from '@bitelens/core';
+import { kitchenAmount, recipeUnlocked } from '@bitelens/core';
 import { useDayPlan, useEntitlements, useLogMeal, usePlanState, useRecipes } from '@/data/hooks';
 import { formatNumber, useT } from '@/i18n';
 import { track } from '@/lib/analytics';
@@ -152,10 +152,13 @@ export default function RecipeDetail() {
 
       <T v="heading">{t('recipe.ingredients')}</T>
       <Card>
+        <T v="caption" muted>
+          {t('recipe.ingredientsFor', { count: recipe.servings })}
+        </T>
         {recipe.ingredients.map((line) => (
           <Row key={line.name} style={{ justifyContent: 'space-between' }}>
             <T style={{ flex: 1 }}>{line.name}</T>
-            <T muted>{formatNumber(line.grams)} g</T>
+            <T muted>{kitchenAmount(line.grams, line.measure)}</T>
           </Row>
         ))}
       </Card>

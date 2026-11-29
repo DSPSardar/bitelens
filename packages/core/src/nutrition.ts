@@ -2,6 +2,8 @@
  * Recipe nutrition is always computed from ingredient quantities, never typed in
  * (spec section 7). Field names mirror the database rows and seed files.
  */
+import type { KitchenMeasure } from './measure';
+
 export type MealType = 'breakfast' | 'lunch' | 'dinner' | 'snack';
 export const MEAL_TYPES: readonly MealType[] = ['breakfast', 'lunch', 'dinner', 'snack'];
 export type RecipeTag = 'halal' | 'vegetarian' | 'high-protein';
@@ -17,6 +19,8 @@ export interface Ingredient {
   fibre_g: number;
   /** USDA FoodData Central ID. */
   source_id: number;
+  /** How to measure this at home without a scale. */
+  measure: KitchenMeasure & { source: 'usda' | 'kitchen' };
 }
 
 export interface RecipeDef {

@@ -93,3 +93,11 @@ Short notes on choices made where the spec was open. Newest at the bottom.
   recipe sites, not clinical evidence.
 - **Welcome screen claim "most effective desi recipes for weight loss"** was added at the owner's request.
   It departs from rule 7 and needs sign-off before launch (see RELEASE.md, Marketing claims).
+- **Global audience (client request).** The spec targeted South Asian users. The app wording, store listing and
+  AI scan prompt are now cuisine-neutral, and twelve international recipes were added. The South Asian
+  recipes stay. All recipes remain halal, which excludes nobody; "halal" is no longer in the headline.
+- **No grams shown for food amounts (client request).** Most people have no kitchen scale, so recipes, manual
+  entry and the scan screen show cups, spoons and pieces. Each ingredient stores how many grams are in one
+  home unit (`measure`), from USDA portion data where it exists, otherwise a standard kitchen conversion.
+  Grams are still stored and used for the nutrition maths; protein, carbs and fat are still shown in grams
+  because that is how nutrition is labelled everywhere.

@@ -121,7 +121,7 @@
       }
     ],
     "steps": [
-      "Whisk the besan with about 200 ml water, turmeric, cumin and salt into a smooth, pourable batter.",
+      "Whisk the besan with a little under 1 cup of water, turmeric, cumin and salt into a smooth, pourable batter.",
       "Stir in the finely chopped onion, tomato, green chilli and coriander.",
       "Heat a non-stick pan, brush with a little oil and pour in a ladle of batter, spreading it thin.",
       "Cook 2-3 minutes each side until golden; repeat to make 4 cheelas.",
@@ -204,6 +204,48 @@
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1753357303396-704b5abe8945?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "greek-yogurt-oat-berry-bowl",
+    "title": "Greek yogurt, oats and berry bowl",
+    "meal_type": "breakfast",
+    "servings": 1,
+    "prep_minutes": 5,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 245
+      },
+      {
+        "ingredient": "oats",
+        "grams": 40
+      },
+      {
+        "ingredient": "strawberries",
+        "grams": 76
+      },
+      {
+        "ingredient": "blueberries",
+        "grams": 74
+      },
+      {
+        "ingredient": "chia-seeds",
+        "grams": 12
+      },
+      {
+        "ingredient": "honey",
+        "grams": 7
+      }
+    ],
+    "steps": [
+      "Spoon the yogurt into a bowl.",
+      "Stir in the oats and chia seeds and leave for a couple of minutes to soften (or overnight in the fridge).",
+      "Halve the strawberries and scatter them over the top with the blueberries.",
+      "Drizzle with the honey and eat straight away."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1633104060731-32143505bacc?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "lighter-paneer-bhurji-toast",
@@ -387,7 +429,7 @@
       "Heat the oil in a saucepan and let the cumin seeds crackle.",
       "Add the onion, green chilli and carrot and cook for 3 minutes.",
       "Stir in the tomato, peas, turmeric and salt and cook 2 minutes more.",
-      "Add the oats and 400 ml water, then simmer 5 minutes, stirring, until thick.",
+      "Add the oats and about one and two-thirds cups of water, then simmer 5 minutes, stirring, until thick.",
       "Mix the grated cucumber into the yogurt to make a quick raita.",
       "Serve the oats topped with coriander and the raita on the side."
     ],
@@ -453,6 +495,113 @@
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1694849789325-914b71ab4075?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "peanut-butter-banana-porridge",
+    "title": "Peanut butter and banana porridge",
+    "meal_type": "breakfast",
+    "servings": 1,
+    "prep_minutes": 10,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "oats",
+        "grams": 40
+      },
+      {
+        "ingredient": "milk-skim",
+        "grams": 245
+      },
+      {
+        "ingredient": "peanut-butter",
+        "grams": 16
+      },
+      {
+        "ingredient": "banana",
+        "grams": 59
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 82
+      },
+      {
+        "ingredient": "chia-seeds",
+        "grams": 6
+      },
+      {
+        "ingredient": "cinnamon",
+        "grams": 1.3
+      }
+    ],
+    "steps": [
+      "Put the oats, milk, chia seeds and cinnamon in a small pan.",
+      "Bring to a gentle simmer and cook for 4-5 minutes, stirring, until thick and creamy.",
+      "Stir in half the peanut butter and pour into a bowl.",
+      "Slice half a banana over the top and add a spoonful of the yogurt.",
+      "Finish with the rest of the peanut butter."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1599450307683-16b29464da5c?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "vegetable-omelette-on-wholegrain-toast",
+    "title": "Vegetable omelette on wholegrain toast",
+    "meal_type": "breakfast",
+    "servings": 1,
+    "prep_minutes": 15,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "egg-whole-raw",
+        "grams": 100
+      },
+      {
+        "ingredient": "egg-white-raw",
+        "grams": 66
+      },
+      {
+        "ingredient": "bell-pepper-red",
+        "grams": 60
+      },
+      {
+        "ingredient": "mushrooms",
+        "grams": 70
+      },
+      {
+        "ingredient": "spinach",
+        "grams": 30
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 123
+      },
+      {
+        "ingredient": "oil-olive",
+        "grams": 4.5
+      },
+      {
+        "ingredient": "salt",
+        "grams": 1.5
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 0.6
+      },
+      {
+        "ingredient": "bread-whole-wheat",
+        "grams": 64
+      }
+    ],
+    "steps": [
+      "Beat the whole eggs and egg whites with the salt and pepper.",
+      "Heat a teaspoon of oil in a non-stick pan and cook the diced pepper and sliced mushrooms for 3-4 minutes.",
+      "Add the spinach and stir until just wilted.",
+      "Pour in the eggs, lower the heat and cook for 2-3 minutes until almost set, then fold the omelette in half.",
+      "Toast the bread and slice the tomato.",
+      "Serve the omelette on the toast with the tomato on the side."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1654739441506-f38441ae0232?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "chana-masala-with-rice-and-raita",
@@ -531,7 +680,7 @@
       "Rinse the rice and boil it in plenty of water for 10-12 minutes, then drain.",
       "Heat the oil, crackle the cumin and brown the onion with the ginger, garlic and green chilli.",
       "Add the ground spices and crushed tomatoes and cook 5 minutes until thick.",
-      "Stir in the drained chickpeas with 150 ml water and simmer 10 minutes, mashing a few to thicken.",
+      "Stir in the drained chickpeas with about two-thirds of a cup of water and simmer 10 minutes, mashing a few to thicken.",
       "Mix the grated cucumber into the yogurt for the raita.",
       "Serve the chana over the rice with raita and coriander."
     ],
@@ -632,11 +781,88 @@
       "Heat the oil with the whole spices, then brown the sliced onion well.",
       "Add the ginger, garlic, green chilli and cubed chicken and sear for 3 minutes.",
       "Stir in the tomato, yogurt, turmeric, chilli powder and salt and cook 5 minutes.",
-      "Add the drained rice, peas and 260 ml water, bring to a boil, then cover tightly.",
+      "Add the drained rice, peas and a generous cup of water, bring to a boil, then cover tightly.",
       "Cook on the lowest heat for 12 minutes, rest 5 minutes, then fluff with the mint and coriander."
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "chicken-burrito-rice-and-bean-bowl",
+    "title": "Chicken burrito-style rice and bean bowl",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 136
+      },
+      {
+        "ingredient": "rice-white-raw",
+        "grams": 92
+      },
+      {
+        "ingredient": "black-beans-cooked",
+        "grams": 172
+      },
+      {
+        "ingredient": "sweetcorn-frozen",
+        "grams": 68
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 123
+      },
+      {
+        "ingredient": "avocado",
+        "grams": 100
+      },
+      {
+        "ingredient": "lettuce-romaine",
+        "grams": 47
+      },
+      {
+        "ingredient": "onion",
+        "grams": 55
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2.1
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 2.3
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 7
+      },
+      {
+        "ingredient": "lime-juice",
+        "grams": 15
+      }
+    ],
+    "steps": [
+      "Rinse the rice and simmer it in twice its volume of water, covered, for 12-15 minutes until tender.",
+      "Cut the chicken into strips and toss with the cumin, paprika, salt and crushed garlic.",
+      "Heat the oil in a pan and cook the chicken and chopped onion for 6-8 minutes until golden and cooked through.",
+      "Add the black beans and sweetcorn and heat through for 3 minutes.",
+      "Dice the tomato and avocado and shred the lettuce.",
+      "Divide the rice between two bowls, top with the chicken and beans, then the tomato, avocado and lettuce.",
+      "Squeeze over the lime juice and serve."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1668665771757-4d42737d295a?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "chicken-tikka-roti-wrap",
@@ -799,7 +1025,7 @@
       "Rinse the daliya and moong daal together and drain.",
       "Heat the ghee in a pressure cooker, crackle the cumin, then soften the onion, ginger and green chilli.",
       "Add the tomato, diced carrot, peas, turmeric and most of the salt and cook for 2 minutes.",
-      "Stir in the daliya and daal with 700 ml water, close the lid and cook for 10 minutes at pressure.",
+      "Stir in the daliya and daal with about 3 cups of water, close the lid and cook for 10 minutes at pressure.",
       "Let the pressure drop, then stir; loosen with a splash of hot water if it is too thick.",
       "Grate the cucumber into the yogurt with a pinch of salt for the raita.",
       "Serve the khichdi topped with coriander, with the raita on the side."
@@ -880,12 +1106,84 @@
       "Rinse the rice and boil it for 10-12 minutes, then drain.",
       "Rub the fish pieces with half the turmeric and salt.",
       "Heat the oil, add the mustard seeds, then soften the onion, ginger and garlic.",
-      "Add the okra and cook 3 minutes, then stir in the crushed tomatoes, spices, tamarind and 150 ml water.",
+      "Add the okra and cook 3 minutes, then stir in the crushed tomatoes, spices, tamarind and about two-thirds of a cup of water.",
       "Simmer 8 minutes, add the coconut milk and slide in the fish.",
       "Poach gently for 5-6 minutes until the fish flakes; serve with the rice and coriander."
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "grilled-chicken-and-chickpea-salad-bowl",
+    "title": "Grilled chicken and chickpea salad bowl",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 136
+      },
+      {
+        "ingredient": "chickpeas-canned",
+        "grams": 253
+      },
+      {
+        "ingredient": "lettuce-romaine",
+        "grams": 94
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 150
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 246
+      },
+      {
+        "ingredient": "bell-pepper-red",
+        "grams": 119
+      },
+      {
+        "ingredient": "onion",
+        "grams": 55
+      },
+      {
+        "ingredient": "oil-olive",
+        "grams": 27
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 30
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 2.3
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1.2
+      },
+      {
+        "ingredient": "pita-whole-wheat",
+        "grams": 64
+      }
+    ],
+    "steps": [
+      "Rub the chicken with the paprika, half the salt and a teaspoon of the oil.",
+      "Cook on a hot grill pan for 5-6 minutes a side until cooked through, rest for a few minutes, then slice.",
+      "Chop the lettuce, cucumber, tomatoes and pepper and thinly slice the onion.",
+      "Whisk the remaining oil with the lemon juice, pepper and the rest of the salt.",
+      "Toss the vegetables and drained chickpeas with the dressing and divide between two bowls.",
+      "Top with the sliced chicken and serve with half a warm pita each."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1762631383846-6bead15b9796?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "keema-matar-with-roti",
@@ -960,7 +1258,7 @@
       "Heat the oil, crackle the cumin and brown the onion with the ginger, garlic and green chilli.",
       "Add the lean mince and cook on a high heat until browned and crumbly.",
       "Stir in the tomato, ground spices and salt and cook until the oil just separates.",
-      "Add the peas and 100 ml water, cover and simmer 8-10 minutes.",
+      "Add the peas and just under half a cup of water, cover and simmer 8-10 minutes.",
       "Scatter with coriander and serve with warm roti."
     ],
     "reviewed": false,
@@ -1043,13 +1341,85 @@
       "Use chana daal (split chickpeas) that has been soaked for a few hours, or whole chickpeas soaked overnight; drain.",
       "Heat the oil in a pressure cooker, crackle the cumin, then cook the onion, ginger, garlic and green chilli until golden.",
       "Add the tomato, turmeric, chilli powder, ground coriander and salt and cook to a thick masala.",
-      "Stir in the daal, the peeled and cubed lauki and 400 ml water, close the lid and cook for 12-15 minutes at pressure.",
+      "Stir in the daal, the peeled and cubed lauki and about one and two-thirds cups of water, close the lid and cook for 12-15 minutes at pressure.",
       "Let the pressure drop, then mash a few pieces of lauki into the gravy and simmer for 2 minutes.",
       "Whisk the yogurt with a pinch of salt for a plain raita and warm the rotis.",
       "Scatter the coriander over the daal and serve with the rotis and raita."
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1626500154744-e4b394ffea16?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "lentil-and-vegetable-soup-with-bread",
+    "title": "Lentil and vegetable soup with wholegrain bread",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "lentils-brown-raw",
+        "grams": 144
+      },
+      {
+        "ingredient": "carrot",
+        "grams": 122
+      },
+      {
+        "ingredient": "onion",
+        "grams": 110
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 242
+      },
+      {
+        "ingredient": "spinach",
+        "grams": 60
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2.1
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 2.3
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1.2
+      },
+      {
+        "ingredient": "oil-olive",
+        "grams": 13.5
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "bread-whole-wheat",
+        "grams": 128
+      }
+    ],
+    "steps": [
+      "Heat a tablespoon of oil in a pot and soften the chopped onion, carrot and garlic for 5 minutes.",
+      "Stir in the cumin and paprika for a few seconds until fragrant.",
+      "Add the rinsed lentils, crushed tomatoes and about 3 cups of water and bring to a boil.",
+      "Cover and simmer for 20 minutes until the lentils are soft.",
+      "Stir in the spinach, salt and pepper and cook 2 minutes more.",
+      "Finish with the lemon juice and serve each bowl with two slices of bread."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1581347860118-588a42326161?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "masoor-daal-with-brown-rice",
@@ -1118,7 +1488,7 @@
     ],
     "steps": [
       "Put the brown rice on to boil; it needs about 25 minutes (or use a pressure cooker).",
-      "Rinse the masoor and simmer with turmeric, salt and 600 ml water for 15-18 minutes until soft.",
+      "Rinse the masoor and simmer with turmeric, salt and about two and a half cups of water for 15-18 minutes until soft.",
       "Stir the tomato and spinach into the daal for the last 5 minutes.",
       "Heat the oil in a small pan, crackle the cumin and fry the onion, garlic and ginger until golden.",
       "Add the chilli powder to the tarka and pour it over the daal.",
@@ -1187,7 +1557,7 @@
     "steps": [
       "Rinse the moong and rice together until the water runs clear.",
       "Heat the ghee in a pressure cooker or heavy pan and crackle the cumin with the ginger.",
-      "Add the moong, rice, carrot, peas, turmeric, salt and 800 ml water.",
+      "Add the moong, rice, carrot, peas, turmeric, salt and about three and a third cups of water.",
       "Pressure-cook for 10 minutes (or simmer covered 25 minutes) until soft and porridge-like.",
       "Stir the grated cucumber and mint into the yogurt.",
       "Serve the khichdi hot with the raita."
@@ -1336,12 +1706,75 @@
       "Rinse the rice and boil it for 10-12 minutes, then drain.",
       "Heat the oil, crackle the cumin and brown the onion with the ginger and garlic.",
       "Add the ground spices and crushed tomatoes and cook to a thick masala.",
-      "Stir in the boiled (or tinned, drained) kidney beans with 200 ml water.",
+      "Stir in the boiled (or tinned, drained) kidney beans with a little under 1 cup of water.",
       "Simmer 10-12 minutes, mashing a few beans so the gravy turns creamy.",
       "Serve over the rice with the yogurt and coriander."
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1668236534990-73c4ed23043c?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "tuna-and-bean-wholegrain-pita",
+    "title": "Tuna and bean wholegrain pita",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 15,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "tuna-canned-water",
+        "grams": 165
+      },
+      {
+        "ingredient": "kidney-beans-cooked",
+        "grams": 88
+      },
+      {
+        "ingredient": "pita-whole-wheat",
+        "grams": 128
+      },
+      {
+        "ingredient": "avocado",
+        "grams": 100
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 123
+      },
+      {
+        "ingredient": "lettuce-romaine",
+        "grams": 47
+      },
+      {
+        "ingredient": "spring-onion",
+        "grams": 30
+      },
+      {
+        "ingredient": "oil-olive",
+        "grams": 13.5
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "salt",
+        "grams": 1.5
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 0.6
+      }
+    ],
+    "steps": [
+      "Drain the tuna and flake it into a bowl with the boiled (or tinned, drained) kidney beans.",
+      "Add the sliced spring onions, olive oil, lemon juice, salt and pepper and mix gently.",
+      "Dice the tomato and half an avocado and shred the lettuce.",
+      "Warm the pitas in a dry pan or toaster and cut each one open to make a pocket.",
+      "Fill the pitas with the lettuce, tuna and bean mix, tomato and avocado and serve."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1666819615040-eff5e52c778a?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "anda-curry-with-brown-rice",
@@ -1417,12 +1850,68 @@
       "Hard-boil the eggs for 9 minutes, cool in cold water and peel.",
       "Heat the oil, crackle the cumin and brown the onion with the ginger and garlic.",
       "Add the crushed tomatoes, ground spices and salt and cook until thick.",
-      "Stir in the peas, yogurt and 150 ml water and simmer 5 minutes.",
+      "Stir in the peas, yogurt and about two-thirds of a cup of water and simmer 5 minutes.",
       "Halve the eggs, nestle them into the gravy and warm through.",
       "Serve with the rice and coriander."
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1661588669110-81142a5b9e57?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "baked-salmon-with-potatoes-and-greens",
+    "title": "Baked salmon with potatoes and green vegetables",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "salmon-raw",
+        "grams": 226
+      },
+      {
+        "ingredient": "potato",
+        "grams": 320
+      },
+      {
+        "ingredient": "broccoli",
+        "grams": 182
+      },
+      {
+        "ingredient": "green-beans",
+        "grams": 100
+      },
+      {
+        "ingredient": "oil-olive",
+        "grams": 13.5
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1.2
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200C (400F). Cut the potatoes into small chunks so they cook quickly.",
+      "Toss the potatoes with half the oil and half the salt, spread on a tray and bake for 10 minutes.",
+      "Rub the salmon with the crushed garlic, pepper and the rest of the oil and salt.",
+      "Add the salmon to the tray and bake for another 12-15 minutes until it flakes easily.",
+      "Meanwhile, steam or boil the broccoli and green beans for 4-5 minutes until just tender.",
+      "Squeeze the lemon juice over the salmon and serve with the potatoes and vegetables."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1676300184021-96fa00e1a987?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "bhindi-masala-with-daal-and-roti",
@@ -1498,7 +1987,7 @@
       }
     ],
     "steps": [
-      "Rinse the masoor daal and simmer it with half the turmeric, half the salt and 500 ml water for 15-18 minutes until soft.",
+      "Rinse the masoor daal and simmer it with half the turmeric, half the salt and about 2 cups of water for 15-18 minutes until soft.",
       "Wipe the okra completely dry, trim it and cut into 2 cm pieces.",
       "Heat most of the oil in a wide pan and fry the okra on medium-high for 6-8 minutes, stirring now and then, until it is no longer sticky; set aside.",
       "In the same pan cook the sliced onion, ginger, garlic and green chilli until golden, then add the tomato, chilli powder, ground coriander and the remaining turmeric and salt.",
@@ -1510,8 +1999,157 @@
     "image_url": "https://images.unsplash.com/photo-1788621138183-dda1ef14b032?w=900&q=70&auto=format&fit=crop"
   },
   {
+    "slug": "chicken-vegetable-and-rice-stir-fry",
+    "title": "Chicken, vegetable and rice stir-fry",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 204
+      },
+      {
+        "ingredient": "rice-white-raw",
+        "grams": 92
+      },
+      {
+        "ingredient": "broccoli",
+        "grams": 182
+      },
+      {
+        "ingredient": "bell-pepper-red",
+        "grams": 119
+      },
+      {
+        "ingredient": "carrot",
+        "grams": 122
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 67
+      },
+      {
+        "ingredient": "spring-onion",
+        "grams": 30
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 14
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "salt",
+        "grams": 3
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1.2
+      }
+    ],
+    "steps": [
+      "Rinse the rice and simmer it in twice its volume of water, covered, for 12-15 minutes until tender.",
+      "Slice the chicken into thin strips and cut the broccoli, pepper and carrot into bite-sized pieces.",
+      "Heat a tablespoon of oil in a wok or large pan over a high heat and stir-fry the chicken for 4-5 minutes until golden.",
+      "Add the garlic, ginger, carrot and broccoli with a splash of water and stir-fry for 4 minutes.",
+      "Add the pepper, peas and spring onions and cook for 2-3 minutes more.",
+      "Season with the salt, black pepper and lemon juice.",
+      "Serve the stir-fry over the rice."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1783196736260-dd788dff4132?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "chickpea-vegetable-stew-with-bulgur",
+    "title": "Mediterranean chickpea and vegetable stew with bulgur",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chickpeas-canned",
+        "grams": 253
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 242
+      },
+      {
+        "ingredient": "eggplant",
+        "grams": 164
+      },
+      {
+        "ingredient": "zucchini",
+        "grams": 196
+      },
+      {
+        "ingredient": "spinach",
+        "grams": 60
+      },
+      {
+        "ingredient": "onion",
+        "grams": 110
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2.1
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 2.3
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-olive",
+        "grams": 13.5
+      },
+      {
+        "ingredient": "bulgur-dry",
+        "grams": 70
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 245
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      }
+    ],
+    "steps": [
+      "Heat a tablespoon of oil in a deep pan and soften the chopped onion and garlic for 3 minutes.",
+      "Add the cubed eggplant and zucchini with the cumin and paprika and cook for 5 minutes.",
+      "Stir in the crushed tomatoes, drained chickpeas, salt and half a cup of water, cover and simmer for 15 minutes.",
+      "Meanwhile, cover the bulgur with a cup of boiling water, put a lid on and leave for 12 minutes, then fluff with a fork.",
+      "Stir the spinach and lemon juice into the stew until the leaves wilt.",
+      "Serve the stew over the bulgur with a big spoonful of yogurt on top."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1708782343809-0050c38b3a1a?w=900&q=70&auto=format&fit=crop"
+  },
+  {
     "slug": "desi-chicken-vegetable-soup",
-    "title": "Desi-style chicken and vegetable soup",
+    "title": "Chicken, lentil and vegetable soup",
     "meal_type": "dinner",
     "servings": 2,
     "prep_minutes": 30,
@@ -1592,7 +2230,7 @@
     ],
     "steps": [
       "Heat the oil in a deep pot, crackle the cumin, then soften the onion, ginger and garlic.",
-      "Add the whole chicken breast, rinsed masoor daal, turmeric, salt and 900 ml water and bring to a boil.",
+      "Add the whole chicken breast, rinsed masoor daal, turmeric, salt and about three and three-quarter cups of water and bring to a boil.",
       "Add the diced potato, carrot and tomato, cover and simmer for 12 minutes.",
       "Lift out the chicken and shred it with two forks.",
       "Add the shredded cabbage, chopped green beans and peas and simmer 5-6 minutes until tender.",
@@ -1681,7 +2319,7 @@
     ],
     "steps": [
       "Rinse the cracked wheat, masoor and moong together.",
-      "Put them in a pressure cooker with the chicken, ginger, garlic, spices, salt and 800 ml water.",
+      "Put them in a pressure cooker with the chicken, ginger, garlic, spices, salt and about three and a third cups of water.",
       "Pressure-cook for 15 minutes until everything is very soft.",
       "Lift out the chicken, shred it, and mash the grains and lentils with a whisk or stick blender.",
       "Return the chicken and simmer, stirring, until thick and stretchy.",
@@ -1843,7 +2481,7 @@
     "steps": [
       "Heat the oil, crackle the cumin and soften the onion, ginger, garlic and green chilli.",
       "Add the crushed tomatoes, ground spices and salt and cook 5 minutes.",
-      "Stir in the boiled (or tinned, drained) black-eyed peas with 200 ml water.",
+      "Stir in the boiled (or tinned, drained) black-eyed peas with a little under 1 cup of water.",
       "Simmer 10-12 minutes until the gravy thickens.",
       "Stir the chopped mint into the yogurt.",
       "Serve the lobia with roti, mint raita and coriander."
@@ -2007,7 +2645,7 @@
     "steps": [
       "Heat the oil, crackle the cumin and soften the onion, ginger and garlic.",
       "Add the crushed tomatoes, ground spices and salt and cook 6-8 minutes until thick.",
-      "Stir in the peas with 150 ml water and simmer 5 minutes.",
+      "Stir in the peas with about two-thirds of a cup of water and simmer 5 minutes.",
       "Add the cubed paneer and warm through for 3 minutes.",
       "Take off the heat and stir in the yogurt for a creamy finish.",
       "Scatter with coriander and serve with roti."
@@ -2107,7 +2745,7 @@
     "steps": [
       "Slice the beef very thinly across the grain so it cooks quickly.",
       "Heat the oil in a pressure cooker, brown the onion and garlic, then sear the beef.",
-      "Add all the ground spices and salt with 450 ml water and pressure-cook for 15 minutes.",
+      "Add all the ground spices and salt with just under 2 cups of water and pressure-cook for 15 minutes.",
       "Whisk the atta with a little cold water, stir it in and simmer 5 minutes until the gravy is silky.",
       "Top with ginger matchsticks, green chilli, coriander and lemon juice.",
       "Serve with warm naan and sliced radish."
@@ -2184,7 +2822,7 @@
       "Put the brown rice on to boil; it needs about 25 minutes.",
       "Heat the oil in a pressure cooker and brown the onion, ginger and garlic.",
       "Add the lamb cut into small cubes and sear well, then stir in the spices, salt and tomato.",
-      "Add 150 ml water and pressure-cook for 12-15 minutes until tender.",
+      "Add about two-thirds of a cup of water and pressure-cook for 12-15 minutes until tender.",
       "Stir in the chopped spinach and cook uncovered 5 minutes until wilted and thick.",
       "Stir in the yogurt off the heat and serve with the rice."
     ],
@@ -2349,7 +2987,7 @@
       }
     ],
     "steps": [
-      "Rinse the toor daal and pressure-cook with turmeric, salt, tomato and 600 ml water for 12 minutes.",
+      "Rinse the toor daal and pressure-cook with turmeric, salt, tomato and about two and a half cups of water for 12 minutes.",
       "Whisk the cooked daal until smooth and simmer to the thickness you like.",
       "Heat the ghee in a small pan and crackle the cumin and mustard seeds.",
       "Add the onion, garlic and ginger, fry until golden, then stir in the chilli powder.",
@@ -2358,6 +2996,104 @@
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1755090154817-58d9d36ec988?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "wholewheat-pasta-with-chicken-and-tomato-sauce",
+    "title": "Wholewheat pasta with chicken and tomato-vegetable sauce",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "pasta-whole-wheat-dry",
+        "grams": 143
+      },
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 136
+      },
+      {
+        "ingredient": "tomatoes-crushed-canned",
+        "grams": 242
+      },
+      {
+        "ingredient": "zucchini",
+        "grams": 196
+      },
+      {
+        "ingredient": "mushrooms",
+        "grams": 70
+      },
+      {
+        "ingredient": "spinach",
+        "grams": 60
+      },
+      {
+        "ingredient": "onion",
+        "grams": 110
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 6
+      },
+      {
+        "ingredient": "oil-olive",
+        "grams": 13.5
+      },
+      {
+        "ingredient": "paprika",
+        "grams": 2.3
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1.2
+      }
+    ],
+    "steps": [
+      "Cook the pasta in a large pot of boiling water for 10-12 minutes until just tender, then drain.",
+      "Meanwhile, heat a tablespoon of oil in a wide pan and brown the diced chicken for 5 minutes.",
+      "Add the chopped onion, garlic, zucchini and mushrooms and cook for 5 minutes until softened.",
+      "Stir in the crushed tomatoes, paprika, salt and pepper and simmer for 8 minutes.",
+      "Add the spinach and stir until wilted.",
+      "Toss the pasta through the sauce and serve."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1685254601174-28de52228929?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "apple-with-peanut-butter",
+    "title": "Apple slices with peanut butter",
+    "meal_type": "snack",
+    "servings": 1,
+    "prep_minutes": 5,
+    "tags": ["halal", "vegetarian"],
+    "ingredients": [
+      {
+        "ingredient": "apple",
+        "grams": 182
+      },
+      {
+        "ingredient": "peanut-butter",
+        "grams": 16
+      },
+      {
+        "ingredient": "cinnamon",
+        "grams": 0.7
+      }
+    ],
+    "steps": [
+      "Wash the apple and cut it into wedges, removing the core.",
+      "Spoon a tablespoon of peanut butter into a small dish.",
+      "Dust the apple wedges with a pinch of cinnamon.",
+      "Dip the wedges into the peanut butter and enjoy."
+    ],
+    "reviewed": false,
+    "image_url": "https://images.unsplash.com/photo-1642339800118-eb551cfa1434?w=900&q=70&auto=format&fit=crop"
   },
   {
     "slug": "bhel-style-puffed-rice",

@@ -3,7 +3,7 @@
 Snap your plate. Know your date.
 
 A mobile app that helps adults lose weight safely: photograph a meal, see its estimated calories,
-and see an estimated goal date that updates from real weigh-ins. Built for South Asian and halal food.
+and see an estimated goal date that updates from real weigh-ins. Built for a global audience: food from any cuisine, and amounts in cups, spoons and pieces, never grams.
 
 ## Live demo
 

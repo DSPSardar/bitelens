@@ -20,16 +20,16 @@ export const en = {
 
   welcome: {
     tagline: 'Snap your plate. Know your date.',
-    body: 'A weight-loss helper made for the food you already love.',
+    body: 'A weight-loss helper for the food you already eat, wherever you are in the world.',
     points: {
       scan: 'Snap any meal to see its estimated calories',
       recipes:
-        'The most effective desi recipes for weight loss are waiting for you: high protein, high fibre, all halal',
+        'The most effective recipes for weight loss are waiting for you: high protein, high fibre, from kitchens around the world',
       date: 'A daily calorie target and an estimated goal date',
     },
     start: 'Get started',
     haveAccount: 'I already have an account',
-    photoAlt: 'A thali with rice, daal and roti',
+    photoAlt: 'A plate of rice, lentils, vegetables and flatbread',
   },
 
   onboarding: {
@@ -96,9 +96,9 @@ export const en = {
     },
     food: {
       title: 'What do you eat?',
-      why: 'We use this to choose recipes for you. All recipes are halal.',
-      all: 'Everything halal',
-      allHint: 'Meat, fish, eggs, dairy and vegetables',
+      why: 'We use this to choose recipes for you.',
+      all: 'I eat everything',
+      allHint: 'Meat, fish, eggs, dairy and vegetables. Every recipe is halal.',
       vegetarian: 'Vegetarian',
       vegetarianHint: 'No meat or fish. Eggs and dairy are fine.',
     },
@@ -267,7 +267,7 @@ export const en = {
       log_every_meal:
         'Your weight has held steady. Try logging every meal for the next 3 days, including drinks and snacks, to see what is being missed.',
       check_portions:
-        'Your weight has gone up a little. Try checking your portions with the slider after each scan, especially rice, roti and oil.',
+        'Your weight has gone up a little. Try checking your portions with the slider after each scan, especially rice, bread and oil.',
     },
   },
 
@@ -292,7 +292,8 @@ export const en = {
     nameLabel: 'Food name',
     removeItem: 'Remove {{name}}',
     notSure: 'Not sure about this one. Please check.',
-    portionLine: '{{grams}} g · {{percent}}% of the estimate',
+    portionLine: 'We saw {{amount}}. Your portion: {{percent}}% of that',
+    portionOnly: 'Your portion: {{percent}}% of what we estimated',
     portionLabel: 'Portion of {{name}}',
     macros: 'Protein {{protein}} g · Carbs {{carbs}} g · Fat {{fat}} g',
     whichMeal: 'Which meal is this?',
@@ -325,13 +326,13 @@ export const en = {
   manual: {
     title: 'Add a meal',
     search: 'Search food',
-    searchHint: 'For example daal, chapati or egg',
+    searchHint: 'For example rice, chicken, lentils or egg',
     noResults: 'Nothing found. Try a simpler word.',
     perServing: '{{kcal}} kcal per serving',
-    per100g: '{{kcal}} kcal per 100 g',
+    perUnit: '{{kcal}} kcal for 1 {{unit}}',
     change: 'Choose something else',
     servings: 'Servings',
-    grams: 'Amount',
+    howMany: 'How many',
     save: 'Save meal',
   },
 
@@ -360,6 +361,8 @@ export const en = {
     servings_one: '{{count}} serving',
     servings_other: '{{count}} servings',
     ingredients: 'Ingredients',
+    ingredientsFor_one: 'For {{count}} serving. No scale needed.',
+    ingredientsFor_other: 'For {{count}} servings. No scale needed.',
     steps: 'Method',
     startCooking: 'Start cooking',
     exitCooking: 'Back to recipe',

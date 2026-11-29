@@ -8,13 +8,13 @@ const ingredients = read('ingredients.json');
 const recipes = read('recipes.json');
 
 // The first five recipes in sort order are open on the free tier: one per meal type plus a
-// second lunch, with a vegetarian and a non-vegetarian main among them.
+// second lunch, mixing cuisines, with vegetarian and non-vegetarian mains among them.
 const FREE_FIRST = [
-  'anda-bhurji-with-roti',
+  'greek-yogurt-oat-berry-bowl',
   'masoor-daal-with-brown-rice',
   'lighter-chicken-karahi',
-  'chana-masala-with-rice-and-raita',
-  'fruit-chaat',
+  'chicken-burrito-rice-and-bean-bowl',
+  'apple-with-peanut-butter',
 ];
 // Mirrors DEFAULT_LIMITS in packages/core/src/limits.ts.
 const LIMITS = {
@@ -39,12 +39,13 @@ const out = [
   '-- Ingredient values are per 100 g from USDA FoodData Central; source_id is the FDC ID.',
   '',
   'insert into public.ingredients',
-  '  (slug, name, kcal, protein_g, carbs_g, fat_g, fibre_g, source_id, source_description, source_dataset)',
+  '  (slug, name, kcal, protein_g, carbs_g, fat_g, fibre_g, source_id, source_description, source_dataset,',
+  '   measure_one, measure_many, measure_grams, measure_source)',
   'values',
   ingredients
     .map(
       (i) =>
-        `  (${q(i.slug)}, ${q(i.name)}, ${i.kcal}, ${i.protein_g}, ${i.carbs_g}, ${i.fat_g}, ${i.fibre_g}, ${i.source_id}, ${q(i.source_description)}, ${q(i.source_dataset)})`,
+        `  (${q(i.slug)}, ${q(i.name)}, ${i.kcal}, ${i.protein_g}, ${i.carbs_g}, ${i.fat_g}, ${i.fibre_g}, ${i.source_id}, ${q(i.source_description)}, ${q(i.source_dataset)}, ${q(i.measure.one)}, ${q(i.measure.many)}, ${i.measure.grams}, ${q(i.measure.source)})`,
     )
     .join(',\n') + ';',
   '',

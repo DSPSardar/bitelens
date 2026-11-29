@@ -343,11 +343,13 @@ export default function Scan() {
                 </Row>
                 {needsCheck(d.original) ? <Tag tone="warn" label={t('scan.notSure')} /> : null}
                 <Row style={{ justifyContent: 'space-between' }}>
-                  <T muted>
-                    {t('scan.portionLine', {
-                      grams: scaled.portion_grams,
-                      percent: Math.round(d.factor * 100),
-                    })}
+                  <T muted style={{ flex: 1 }}>
+                    {d.original.portion_text
+                      ? t('scan.portionLine', {
+                          amount: d.original.portion_text,
+                          percent: Math.round(d.factor * 100),
+                        })
+                      : t('scan.portionOnly', { percent: Math.round(d.factor * 100) })}
                   </T>
                   <T v="heading">
                     {formatNumber(scaled.calories)} {t('common.kcal')}

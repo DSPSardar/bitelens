@@ -17,12 +17,20 @@ import { SlotPicker, slotForNow } from '@/ui/SlotPicker';
 import { Button, Card, Choice, Field, Row, Screen, T } from '@/ui/kit';
 import { space } from '@/ui/theme';
 
-/** What the search can return: a recipe (per serving) or an ingredient (per 100 g). */
+/**
+ * What the search can return: a recipe, counted in servings, or an ingredient, counted in its
+ * kitchen measure (cups, spoons, pieces). Amounts are never entered in grams.
+ */
 interface Hit {
   key: string;
   name: string;
   kind: 'recipe' | 'food';
-  /** Calories for one serving (recipe) or 100 g (food). */
+  /** Unit words for one and for many, e.g. "cup" / "cups". Empty for recipes. */
+  unitOne: string;
+  unitMany: string;
+  /** Grams in one unit (ingredients only), kept for the log. */
+  unitGrams: number;
+  /** Calories and macros for one serving (recipe) or one unit (food). */
   kcal: number;
   protein: number;
   carbs: number;
@@ -58,6 +66,9 @@ export default function LogManual() {
         key: `r:${r.slug}`,
         name: r.title,
         kind: 'recipe' as const,
+        unitOne: '',
+        unitMany: '',
+        unitGrams: 0,
         kcal: r.nutrition.kcal,
         protein: r.nutrition.protein_g,
         carbs: r.nutrition.carbs_g,
@@ -67,20 +78,22 @@ export default function LogManual() {
         key: `f:${f.slug}`,
         name: f.name,
         kind: 'food' as const,
-        kcal: f.nutrition.kcal,
-        protein: f.nutrition.protein_g,
-        carbs: f.nutrition.carbs_g,
-        fat: f.nutrition.fat_g,
+        unitOne: f.measure.one,
+        unitMany: f.measure.many,
+        unitGrams: f.measure.grams,
+        kcal: (f.nutrition.kcal * f.measure.grams) / 100,
+        protein: (f.nutrition.protein_g * f.measure.grams) / 100,
+        carbs: (f.nutrition.carbs_g * f.measure.grams) / 100,
+        fat: (f.nutrition.fat_g * f.measure.grams) / 100,
       })),
     ];
     return all.filter((h) => words.every((w) => h.name.toLowerCase().includes(w))).slice(0, 12);
   }, [query, recipes, foods]);
 
-  // Recipes are entered in servings, ingredients in grams.
+  // Recipes are entered in servings, ingredients in cups, spoons or pieces.
   const quantity = Number(amount.replace(',', '.'));
-  const factor = picked ? (picked.kind === 'recipe' ? quantity : quantity / 100) : 0;
-  const valid =
-    picked !== null && quantity > 0 && quantity <= (picked.kind === 'recipe' ? 10 : 2000);
+  const factor = picked ? quantity : 0;
+  const valid = picked !== null && quantity >= 0.25 && quantity <= 20;
   const kcal = valid && picked ? Math.round(picked.kcal * factor) : 0;
 
   const save = () => {
@@ -91,7 +104,7 @@ export default function LogManual() {
       protein_g: Math.round(picked.protein * factor * 10) / 10,
       carbs_g: Math.round(picked.carbs * factor * 10) / 10,
       fat_g: Math.round(picked.fat * factor * 10) / 10,
-      ...(picked.kind === 'food' ? { portion_grams: quantity } : {}),
+      ...(picked.kind === 'food' ? { portion_grams: Math.round(quantity * picked.unitGrams) } : {}),
     };
     logMeal.mutate(
       {
@@ -133,8 +146,9 @@ export default function LogManual() {
           <Card>
             <T v="heading">{picked.name}</T>
             <T v="caption" muted>
-              {t(picked.kind === 'recipe' ? 'manual.perServing' : 'manual.per100g', {
-                kcal: formatNumber(picked.kcal),
+              {t(picked.kind === 'recipe' ? 'manual.perServing' : 'manual.perUnit', {
+                kcal: formatNumber(Math.round(picked.kcal)),
+                unit: picked.unitOne,
               })}
             </T>
             <Button kind="ghost" label={t('manual.change')} onPress={() => setPicked(null)} />
@@ -142,8 +156,14 @@ export default function LogManual() {
           <Row>
             <Field
               testID="manual-amount"
-              label={t(picked.kind === 'recipe' ? 'manual.servings' : 'manual.grams')}
-              suffix={picked.kind === 'recipe' ? undefined : 'g'}
+              label={t(picked.kind === 'recipe' ? 'manual.servings' : 'manual.howMany')}
+              suffix={
+                picked.kind === 'recipe'
+                  ? undefined
+                  : quantity > 1
+                    ? picked.unitMany
+                    : picked.unitOne
+              }
               keyboardType="decimal-pad"
               maxLength={5}
               value={amount}
@@ -177,13 +197,14 @@ export default function LogManual() {
               key={hit.key}
               testID={`hit-${hit.key}`}
               label={hit.name}
-              hint={t(hit.kind === 'recipe' ? 'manual.perServing' : 'manual.per100g', {
-                kcal: formatNumber(hit.kcal),
+              hint={t(hit.kind === 'recipe' ? 'manual.perServing' : 'manual.perUnit', {
+                kcal: formatNumber(Math.round(hit.kcal)),
+                unit: hit.unitOne,
               })}
               selected={false}
               onPress={() => {
                 setPicked(hit);
-                setAmount(hit.kind === 'recipe' ? '1' : '100');
+                setAmount('1');
               }}
             />
           ))}
