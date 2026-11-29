@@ -45,13 +45,13 @@ describe('seed ingredients', () => {
 });
 
 describe('seed recipes', () => {
-  it('has 30 recipes: 7 breakfasts, 9 lunches, 9 dinners, 5 snacks', () => {
-    expect(recipes).toHaveLength(30);
+  it('has 36 recipes: 7 breakfasts, 11 lunches, 12 dinners, 6 snacks', () => {
+    expect(recipes).toHaveLength(36);
     const count = (t: string) => recipes.filter((r) => r.meal_type === t).length;
     expect([count('breakfast'), count('lunch'), count('dinner'), count('snack')]).toEqual([
-      7, 9, 9, 5,
+      7, 11, 12, 6,
     ]);
-    expect(new Set(recipes.map((r) => r.slug)).size).toBe(30);
+    expect(new Set(recipes.map((r) => r.slug)).size).toBe(36);
   });
 
   it('every recipe is halal, unreviewed, has steps, and passes the recipe rules', () => {

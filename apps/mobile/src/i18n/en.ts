@@ -24,7 +24,7 @@ export const en = {
     points: {
       scan: 'Snap any meal to see its estimated calories',
       recipes:
-        '30 lighter desi recipes are waiting for you: daal, karahi, biryani and more, all halal',
+        'The most effective desi recipes for weight loss are waiting for you: high protein, high fibre, all halal',
       date: 'A daily calorie target and an estimated goal date',
     },
     start: 'Get started',

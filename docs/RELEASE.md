@@ -10,7 +10,7 @@ Work down the list. "Owner" items need accounts or people only the owner can sup
 - [ ] Supabase project (choose the region with the privacy reviewer)
 - [ ] Anthropic API key
 - [ ] RevenueCat account; PostHog account
-- [ ] Registered dietitian to review the 30 recipes
+- [ ] Registered dietitian to review the 36 recipes
 - [ ] Legal review of `docs/PRIVACY.md` and `docs/TERMS.md`
 
 ## 2. Backend
@@ -66,6 +66,14 @@ Work down the list. "Owner" items need accounts or people only the owner can sup
 - [ ] Review notes for Apple: where account deletion is (Settings → Delete my account), a test account,
       and that the app gives general information, not medical advice
 - [ ] `eas build --profile production` then `eas submit`
+
+## Marketing claims
+
+- [ ] The welcome screen says "The most effective desi recipes for weight loss". This is a claim, and it
+      was added at the owner's request against the spec's rule 7 (no text that promises a result). Have the
+      legal reviewer and the dietitian approve it, or change it, before store submission: Apple and Google
+      can reject health apps for unsupported claims. The line is `welcome.points.recipes` in
+      `apps/mobile/src/i18n/en.ts`.
 
 ## Safety rules to re-check before every release
 

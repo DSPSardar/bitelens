@@ -1044,6 +1044,18 @@
     "source_dataset": "SR Legacy"
   },
   {
+    "slug": "moong-sprouts",
+    "name": "Moong sprouts (sprouted mung beans), raw",
+    "kcal": 30,
+    "protein_g": 3.04,
+    "carbs_g": 5.94,
+    "fat_g": 0.18,
+    "fibre_g": 1.8,
+    "source_id": 169957,
+    "source_description": "Mung beans, mature seeds, sprouted, raw",
+    "source_dataset": "SR Legacy"
+  },
+  {
     "slug": "mushrooms",
     "name": "Mushrooms, white",
     "kcal": 22,

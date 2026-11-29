@@ -83,3 +83,13 @@ Short notes on choices made where the spec was open. Newest at the bottom.
   readable by everyone, and the planner and projection are pure functions that run on the device,
   so there is nothing on the server to refuse. Say if these should move behind the server.
 - **Bundle ID `com.bitelens.app` is a placeholder** until the name check is done.
+
+## After v1 build
+
+- **Six recipes added (36 total)** from a web search of dishes commonly recommended for weight loss that
+  were missing: sprouted moong chaat, masala grilled fish, daliya khichdi, lauki chana daal, chicken and
+  vegetable soup, bhindi masala. Only the dish ideas came from the web; the recipes are written fresh and
+  their nutrition is computed from USDA ingredient values like the rest. The sources are lifestyle and
+  recipe sites, not clinical evidence.
+- **Welcome screen claim "most effective desi recipes for weight loss"** was added at the owner's request.
+  It departs from rule 7 and needs sign-off before launch (see RELEASE.md, Marketing claims).

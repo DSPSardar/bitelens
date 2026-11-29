@@ -727,6 +727,86 @@
     "image_url": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=900&q=70&auto=format&fit=crop"
   },
   {
+    "slug": "daliya-moong-khichdi-with-raita",
+    "title": "Daliya and moong khichdi with raita",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "bulgur-dry",
+        "grams": 100
+      },
+      {
+        "ingredient": "moong-dal-raw",
+        "grams": 90
+      },
+      {
+        "ingredient": "onion",
+        "grams": 60
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "carrot",
+        "grams": 80
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 80
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 4
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "ghee",
+        "grams": 8
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 250
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 100
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Rinse the daliya and moong daal together and drain.",
+      "Heat the ghee in a pressure cooker, crackle the cumin, then soften the onion, ginger and green chilli.",
+      "Add the tomato, diced carrot, peas, turmeric and most of the salt and cook for 2 minutes.",
+      "Stir in the daliya and daal with 700 ml water, close the lid and cook for 10 minutes at pressure.",
+      "Let the pressure drop, then stir; loosen with a splash of hot water if it is too thick.",
+      "Grate the cucumber into the yogurt with a pinch of salt for the raita.",
+      "Serve the khichdi topped with coriander, with the raita on the side."
+    ],
+    "reviewed": false
+  },
+  {
     "slug": "fish-curry-with-rice",
     "title": "Light fish curry with okra and rice",
     "meal_type": "lunch",
@@ -884,6 +964,90 @@
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1609183556292-f208be1a9644?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "lauki-chana-daal-with-roti",
+    "title": "Lauki chana daal with roti and raita",
+    "meal_type": "lunch",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chickpeas-raw",
+        "grams": 120
+      },
+      {
+        "ingredient": "bottle-gourd",
+        "grams": 400
+      },
+      {
+        "ingredient": "onion",
+        "grams": 80
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 150
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 4
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 10
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 100
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 250
+      }
+    ],
+    "steps": [
+      "Use chana daal (split chickpeas) that has been soaked for a few hours, or whole chickpeas soaked overnight; drain.",
+      "Heat the oil in a pressure cooker, crackle the cumin, then cook the onion, ginger, garlic and green chilli until golden.",
+      "Add the tomato, turmeric, chilli powder, ground coriander and salt and cook to a thick masala.",
+      "Stir in the daal, the peeled and cubed lauki and 400 ml water, close the lid and cook for 12-15 minutes at pressure.",
+      "Let the pressure drop, then mash a few pieces of lauki into the gravy and simmer for 2 minutes.",
+      "Whisk the yogurt with a pinch of salt for a plain raita and warm the rotis.",
+      "Scatter the coriander over the daal and serve with the rotis and raita."
+    ],
+    "reviewed": false
   },
   {
     "slug": "masoor-daal-with-brown-rice",
@@ -1259,6 +1423,182 @@
     "image_url": "https://images.unsplash.com/photo-1661588669110-81142a5b9e57?w=900&q=70&auto=format&fit=crop"
   },
   {
+    "slug": "bhindi-masala-with-daal-and-roti",
+    "title": "Bhindi masala with daal and roti",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "vegetarian", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "okra",
+        "grams": 350
+      },
+      {
+        "ingredient": "onion",
+        "grams": 120
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 150
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 4
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 3
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 2
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 5
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 12
+      },
+      {
+        "ingredient": "masoor-dal-raw",
+        "grams": 100
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 100
+      },
+      {
+        "ingredient": "greek-yogurt-nonfat",
+        "grams": 150
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 8
+      }
+    ],
+    "steps": [
+      "Rinse the masoor daal and simmer it with half the turmeric, half the salt and 500 ml water for 15-18 minutes until soft.",
+      "Wipe the okra completely dry, trim it and cut into 2 cm pieces.",
+      "Heat most of the oil in a wide pan and fry the okra on medium-high for 6-8 minutes, stirring now and then, until it is no longer sticky; set aside.",
+      "In the same pan cook the sliced onion, ginger, garlic and green chilli until golden, then add the tomato, chilli powder, ground coriander and the remaining turmeric and salt.",
+      "Return the okra to the pan and cook uncovered for 4-5 minutes.",
+      "Sizzle the cumin in the remaining oil and pour it over the daal.",
+      "Serve the bhindi and daal with warm rotis, the yogurt and a scatter of coriander."
+    ],
+    "reviewed": false
+  },
+  {
+    "slug": "desi-chicken-vegetable-soup",
+    "title": "Desi-style chicken and vegetable soup",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 30,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "chicken-breast-raw",
+        "grams": 160
+      },
+      {
+        "ingredient": "masoor-dal-raw",
+        "grams": 70
+      },
+      {
+        "ingredient": "potato",
+        "grams": 150
+      },
+      {
+        "ingredient": "carrot",
+        "grams": 120
+      },
+      {
+        "ingredient": "cabbage",
+        "grams": 120
+      },
+      {
+        "ingredient": "green-beans",
+        "grams": 100
+      },
+      {
+        "ingredient": "peas-green-frozen",
+        "grams": 80
+      },
+      {
+        "ingredient": "onion",
+        "grams": 80
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 10
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "black-pepper",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 10
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 15
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 10
+      }
+    ],
+    "steps": [
+      "Heat the oil in a deep pot, crackle the cumin, then soften the onion, ginger and garlic.",
+      "Add the whole chicken breast, rinsed masoor daal, turmeric, salt and 900 ml water and bring to a boil.",
+      "Add the diced potato, carrot and tomato, cover and simmer for 12 minutes.",
+      "Lift out the chicken and shred it with two forks.",
+      "Add the shredded cabbage, chopped green beans and peas and simmer 5-6 minutes until tender.",
+      "Return the chicken to the pot and season with the black pepper and lemon juice.",
+      "Ladle into bowls and top with the coriander."
+    ],
+    "reviewed": false
+  },
+  {
     "slug": "haleem-style-chicken-and-lentils",
     "title": "Haleem-style chicken, lentils and cracked wheat",
     "meal_type": "dinner",
@@ -1506,6 +1846,89 @@
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1602873520153-ec56ca3c205b?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "masala-grilled-fish-with-kachumber",
+    "title": "Masala grilled fish with kachumber and roti",
+    "meal_type": "dinner",
+    "servings": 2,
+    "prep_minutes": 25,
+    "tags": ["halal", "high-protein"],
+    "ingredients": [
+      {
+        "ingredient": "tilapia-raw",
+        "grams": 240
+      },
+      {
+        "ingredient": "yogurt-low-fat",
+        "grams": 60
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 20
+      },
+      {
+        "ingredient": "ginger",
+        "grams": 8
+      },
+      {
+        "ingredient": "garlic",
+        "grams": 8
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 2
+      },
+      {
+        "ingredient": "turmeric",
+        "grams": 1
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-seeds",
+        "grams": 2
+      },
+      {
+        "ingredient": "salt",
+        "grams": 4
+      },
+      {
+        "ingredient": "oil-canola",
+        "grams": 8
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 150
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 150
+      },
+      {
+        "ingredient": "onion",
+        "grams": 80
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 10
+      },
+      {
+        "ingredient": "chapati-whole-wheat",
+        "grams": 140
+      }
+    ],
+    "steps": [
+      "Mix the yogurt, half the lemon juice, grated ginger and garlic, chilli powder, turmeric, ground cumin and coriander and most of the salt.",
+      "Coat the fish fillets in the marinade and leave for 10 minutes while the grill or grill pan heats up.",
+      "Brush the fish with the oil and grill on high for 3-4 minutes a side until charred at the edges and flaking.",
+      "Dice the cucumber, tomato and onion and dress with the remaining lemon juice, salt and the coriander.",
+      "Warm the rotis on a dry pan.",
+      "Serve the fish with the kachumber and rotis."
+    ],
+    "reviewed": false
   },
   {
     "slug": "matar-paneer-with-roti",
@@ -2199,5 +2622,67 @@
     ],
     "reviewed": false,
     "image_url": "https://images.unsplash.com/photo-1789990664839-8dbbb04521fc?w=900&q=70&auto=format&fit=crop"
+  },
+  {
+    "slug": "sprouted-moong-chaat",
+    "title": "Sprouted moong chaat",
+    "meal_type": "snack",
+    "servings": 2,
+    "prep_minutes": 10,
+    "tags": ["halal", "vegetarian"],
+    "ingredients": [
+      {
+        "ingredient": "moong-sprouts",
+        "grams": 300
+      },
+      {
+        "ingredient": "onion",
+        "grams": 60
+      },
+      {
+        "ingredient": "tomato",
+        "grams": 100
+      },
+      {
+        "ingredient": "cucumber",
+        "grams": 100
+      },
+      {
+        "ingredient": "peanuts-roasted",
+        "grams": 20
+      },
+      {
+        "ingredient": "green-chilli",
+        "grams": 4
+      },
+      {
+        "ingredient": "lemon-juice",
+        "grams": 20
+      },
+      {
+        "ingredient": "cumin-seeds",
+        "grams": 1
+      },
+      {
+        "ingredient": "chilli-powder",
+        "grams": 1
+      },
+      {
+        "ingredient": "salt",
+        "grams": 2
+      },
+      {
+        "ingredient": "coriander-leaves",
+        "grams": 10
+      }
+    ],
+    "steps": [
+      "Rinse the moong sprouts well, then steam or blanch them for 2-3 minutes so they stay crunchy; drain.",
+      "Finely dice the onion, tomato and cucumber and chop the green chilli.",
+      "Toast the cumin in a dry pan for a minute and crush it roughly.",
+      "Toss the sprouts with the vegetables, cumin, chilli powder, salt and lemon juice.",
+      "Top with the roasted peanuts and coriander and eat straight away."
+    ],
+    "reviewed": false
   }
 ]

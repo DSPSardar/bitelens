@@ -25,7 +25,7 @@ Food photos are stock photos from Unsplash, chosen to look like each dish; see
 | `apps/mobile`   | Expo (React Native) app, Expo Router, TypeScript strict                         |
 | `packages/core` | Pure logic, no I/O: calorie engine and safety rules, planner, nutrition, limits |
 | `supabase`      | Migrations, row-level security, seed data, Edge Functions, RLS tests            |
-| `supabase/seed` | 152 USDA ingredients and 30 recipes (JSON); `seed.sql` is generated from them   |
+| `supabase/seed` | USDA ingredients and 36 recipes (JSON); `seed.sql` is generated from them       |
 | `scripts`       | Seed builder and consistency checks                                             |
 | `docs`          | Decisions, later ideas, legal drafts, store listing, release checklist          |
 
