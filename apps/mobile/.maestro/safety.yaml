@@ -1,0 +1,29 @@
+# Rule 1: a user under 18 gets a kind message and no plan.
+appId: com.bitelens.app
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: get-started
+- tapOn:
+    id: goal-lose
+- tapOn:
+    id: continue
+- tapOn:
+    id: sex-female
+- tapOn:
+    id: continue
+- tapOn:
+    id: birth-day
+- inputText: '01'
+- tapOn:
+    id: birth-month
+- inputText: '01'
+- tapOn:
+    id: birth-year
+- inputText: '2012'
+- tapOn:
+    id: continue
+- assertVisible: BiteLens plans are for adults
+- assertNotVisible:
+    id: use-logging

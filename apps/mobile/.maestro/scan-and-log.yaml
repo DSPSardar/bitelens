@@ -1,0 +1,40 @@
+# After onboarding: a sample scan is confirmed and saved, a recipe is cooked, a weigh-in is logged.
+# Demo mode only (uses the sample scan button, which does not exist with a real backend).
+appId: com.bitelens.app
+---
+- runFlow: onboarding.yaml
+- tapOn:
+    id: scan-button
+- tapOn:
+    id: scan-sample
+- assertVisible: Does this look right?
+- assertVisible: Not sure about this one. Please check.
+- assertVisible: estimate
+- tapOn:
+    id: scan-save
+- assertVisible: Logged
+- tapOn:
+    id: tab-recipes
+- tapOn:
+    id: recipe-lighter-chicken-karahi
+- tapOn:
+    id: start-cooking
+- assertVisible: Step 1 of.*
+- tapOn:
+    id: cook-next
+- assertVisible: Step 2 of.*
+- back
+- tapOn:
+    id: tab-progress
+- tapOn:
+    id: weigh-in
+- inputText: '89.4'
+- tapOn:
+    id: weigh-in-save
+- assertVisible: '89.4'
+- tapOn:
+    id: tab-settings
+- scrollUntilVisible:
+    element:
+      id: delete-account
+- assertVisible: BiteLens gives general information, not medical advice.

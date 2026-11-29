@@ -1,0 +1,65 @@
+# New user finishes onboarding and sees an estimated date, then lands on Today.
+# Run against a demo-mode build (no Supabase env vars): `maestro test apps/mobile/.maestro`
+appId: com.bitelens.app
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: get-started
+- tapOn:
+    id: goal-lose
+- tapOn:
+    id: continue
+- tapOn:
+    id: sex-male
+- tapOn:
+    id: continue
+- tapOn:
+    id: birth-day
+- inputText: '01'
+- tapOn:
+    id: birth-month
+- inputText: '06'
+- tapOn:
+    id: birth-year
+- inputText: '1986'
+- tapOn:
+    id: continue
+- tapOn:
+    id: height-cm
+- inputText: '175'
+- tapOn:
+    id: continue
+- tapOn:
+    id: weight
+- inputText: '90'
+- tapOn:
+    id: continue
+- tapOn:
+    id: goal-weight
+- inputText: '80'
+- tapOn:
+    id: continue
+- tapOn:
+    id: activity-light
+- tapOn:
+    id: continue
+- tapOn:
+    id: food-all
+- tapOn:
+    id: continue
+- tapOn:
+    id: medical-none
+- tapOn:
+    id: continue
+- assertVisible: Estimated
+- assertVisible:
+    id: target-kcal
+- assertVisible: '.*between.*and.*'
+- tapOn:
+    id: date-continue
+- assertVisible: BiteLens Pro
+- assertVisible: Restore purchases
+- tapOn:
+    id: paywall-skip
+- assertVisible: calories left today

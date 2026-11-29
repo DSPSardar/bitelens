@@ -14,7 +14,8 @@
     "format:check": "prettier --check .",
     "seed:build": "node scripts/build-seed.mjs",
     "check:sync": "node scripts/check-sync.mjs",
-    "test:rls": "supabase/tests/run-rls.sh"
+    "test:rls": "supabase/tests/run-rls.sh",
+    "check:strings": "node scripts/check-strings.mjs"
   },
   "devDependencies": {
     "eslint": "^9.39.5",

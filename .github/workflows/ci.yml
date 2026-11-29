@@ -25,3 +25,23 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
+      - run: pnpm check:sync
+      - run: pnpm check:strings
+
+  functions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+      - run: deno check scan-meal/index.ts delete-account/index.ts revenuecat-webhook/index.ts
+        working-directory: supabase/functions
+
+  rls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      # The runner image ships PostgreSQL; put its server binaries on the PATH.
+      - run: echo "$(pg_config --bindir)" >> "$GITHUB_PATH"
+      - run: supabase/tests/run-rls.sh
