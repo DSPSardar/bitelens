@@ -14,4 +14,11 @@ module.exports = defineConfig([
   ]),
   expoConfig,
   prettierConfig,
+  {
+    rules: {
+      // TypeScript already checks that imports resolve, including the '@/' alias.
+      'import/no-unresolved': 'off',
+      'import/no-named-as-default-member': 'off',
+    },
+  },
 ]);

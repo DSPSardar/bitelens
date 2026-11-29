@@ -431,6 +431,27 @@ describe('reproject', () => {
     expect(r.weeklyLossKg).toBeCloseTo(0.5, 1);
   });
 
+  it('pauses when weight came down early and then stalled for three weeks', () => {
+    const weighIns = [
+      ...series(90, 0.7, 14),
+      ...series(88.6, 0, 21).map((w) => ({ ...w, date: addDays(w.date, 15) })),
+    ];
+    const r = reproject(plan, weighIns, addDays(TODAY, 36));
+    expect(r.status).toBe('paused');
+  });
+
+  it('falls back to the first week when the comparison week has no weigh-ins', () => {
+    const weighIns = [
+      { date: TODAY, kg: 90 },
+      { date: addDays(TODAY, 1), kg: 90 },
+      { date: addDays(TODAY, 2), kg: 90 },
+      { date: addDays(TODAY, 30), kg: 88 },
+    ];
+    const r = reproject(plan, weighIns, addDays(TODAY, 30));
+    if (r.status !== 'trend') throw new Error(r.status);
+    expect(r.weeklyLossKg).toBeCloseTo((2 / 29) * 7, 2);
+  });
+
   it('ignores weigh-ins dated after today', () => {
     const weighIns = [...series(90, 0.5, 21), { date: addDays(TODAY, 60), kg: 60 }];
     const r = reproject(plan, weighIns, addDays(TODAY, 21));

@@ -41,8 +41,11 @@ export const KCAL_PER_KG = 7700;
 export const TREND_MIN_DAYS = 14;
 /** …and this many weigh-ins. */
 export const TREND_MIN_WEIGH_INS = 4;
-/** A measured trend smaller than this (kg per week) is treated as flat. */
-export const TREND_FLAT_KG_PER_WEEK = 0.05;
+/**
+ * A measured trend smaller than this (kg per week) is treated as flat. Under 100 g a week
+ * cannot be told apart from normal day-to-day changes, and would give a date years away.
+ */
+export const TREND_FLAT_KG_PER_WEEK = 0.1;
 
 const LIMITS = { heightCm: [120, 230], weightKg: [30, 300], age: [0, 110] } as const;
 const MS_PER_DAY = 86_400_000;
@@ -304,9 +307,9 @@ function mean(values: readonly number[]): number {
  * Goal-date projection from real weigh-ins.
  *
  * Before 14 days and 4 weigh-ins: the plan's formula rate, from the latest weight.
- * After: the measured trend — the average of the first 7 days of weigh-ins compared with
- * the average of the latest 7 days — capped at 1.0 kg per week. A flat or rising trend
- * returns `paused` with one suggestion and no date.
+ * After: the measured trend — the average of the latest 7 days of weigh-ins compared with
+ * the 7-day average from two weeks earlier — capped at 1.0 kg per week. A flat or rising
+ * trend returns `paused` with one suggestion and no date.
  */
 export function reproject(
   plan: Pick<Plan, 'startKg' | 'goalKg' | 'weeklyLossKg'>,
@@ -322,8 +325,11 @@ export function reproject(
   if (first && last && sorted.length >= TREND_MIN_WEIGH_INS) {
     const day = (w: WeighIn) => daysBetween(first.date, w.date);
     const lastDay = day(last);
-    const head = sorted.filter((w) => day(w) <= 6);
     const tail = sorted.filter((w) => day(w) >= lastDay - 6);
+    // Compare with the week that ended two weeks earlier, so a recent stall shows up quickly.
+    // With no weigh-ins in that week, fall back to the first week of the plan.
+    const earlier = sorted.filter((w) => day(w) >= lastDay - 20 && day(w) <= lastDay - 14);
+    const head = earlier.length > 0 ? earlier : sorted.filter((w) => day(w) <= 6);
     const spanDays = mean(tail.map(day)) - mean(head.map(day));
 
     if (daysBetween(first.date, today) >= TREND_MIN_DAYS && spanDays >= 7) {

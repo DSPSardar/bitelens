@@ -1,24 +1,18 @@
-import { APP_NAME, TAGLINE } from '@bitelens/core';
-import { StyleSheet, Text, View } from 'react-native';
+import { Redirect } from 'expo-router';
+import { useProfile } from '@/data/hooks';
+import { useOnboarding } from '@/state/onboarding';
+import { useSession } from '@/state/session';
+import { Loading } from '@/ui/kit';
 
-// Phase 0 placeholder. The real Welcome screen is built in Phase 2.
+/** Decides where the app opens: welcome, sign-in, finishing setup, or Today. */
 export default function Index() {
-  return (
-    <View style={styles.container}>
-      <Text style={styles.name}>{APP_NAME}</Text>
-      <Text style={styles.tagline}>{TAGLINE}</Text>
-    </View>
-  );
-}
+  const { ready, userId } = useSession();
+  const pending = useOnboarding((s) => s.pending);
+  const profile = useProfile();
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    padding: 24,
-    backgroundColor: '#FFFFFF',
-  },
-  name: { fontSize: 40, fontWeight: '700', color: '#111111' },
-  tagline: { marginTop: 8, fontSize: 17, color: '#444444', textAlign: 'center' },
-});
+  if (!ready) return <Loading />;
+  if (!userId) return <Redirect href={pending ? '/auth' : '/welcome'} />;
+  if (profile.isLoading) return <Loading />;
+  if (profile.data) return <Redirect href="/(tabs)/today" />;
+  return <Redirect href={pending ? '/finish' : '/welcome'} />;
+}

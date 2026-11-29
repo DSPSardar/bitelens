@@ -7,7 +7,13 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bitelens.app",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "BiteLens uses the camera to photograph your meal and estimate its calories.",
+        "NSPhotoLibraryUsageDescription": "BiteLens lets you choose a meal photo to estimate its calories."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -16,15 +22,28 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.bitelens.app",
+      "permissions": ["android.permission.CAMERA"]
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "scheme": "bitelens",
-    "plugins": ["expo-router"],
-    "experiments": {
-      "typedRoutes": true
-    }
+    "plugins": [
+      "expo-router",
+      "expo-localization",
+      "expo-image",
+      "expo-web-browser",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "BiteLens uses the camera to photograph your meal and estimate its calories.",
+          "photosPermission": "BiteLens lets you choose a meal photo to estimate its calories.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-apple-authentication"
+    ]
   }
 }

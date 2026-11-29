@@ -78,6 +78,8 @@ create table public.recipes (
   tags text[] not null default '{}' check (tags <@ array['halal', 'vegetarian', 'high-protein']),
   -- False until a registered dietitian signs off.
   reviewed boolean not null default false,
+  -- Optional food photo (public URL). Null shows a placeholder.
+  image_url text,
   -- The first N recipes in this order are open on the free tier.
   sort_order integer not null default 0
 );
